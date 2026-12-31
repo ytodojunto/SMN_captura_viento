@@ -1,0 +1,3530 @@
+{
+  "capturado_en": "2026-12-31T21:59:36.624537+00:00",
+  "ciclo_init": "2026-12-31T18:00:00+00:00",
+  "publicado_en": "2026-12-31T20:35:57+00:00",
+  "retraso_captura_h": 1.39,
+  "archivos_procesados": 73,
+  "archivos_fallidos": [],
+  "estaciones": {
+    "Martín García": [
+      {
+        "hora_pronostico": 0,
+        "valido_para": "2026-12-31T18:00:00+00:00",
+        "viento_10m_ms": 2.73934006690979,
+        "direccion_10m_deg": 81.6268539428711
+      },
+      {
+        "hora_pronostico": 1,
+        "valido_para": "2026-12-31T19:00:00+00:00",
+        "viento_10m_ms": 1.8506828546524048,
+        "direccion_10m_deg": 85.36190032958984
+      },
+      {
+        "hora_pronostico": 2,
+        "valido_para": "2026-12-31T20:00:00+00:00",
+        "viento_10m_ms": 0.5574533939361572,
+        "direccion_10m_deg": 99.82904052734375
+      },
+      {
+        "hora_pronostico": 3,
+        "valido_para": "2026-12-31T21:00:00+00:00",
+        "viento_10m_ms": 1.1831916570663452,
+        "direccion_10m_deg": 99.78441619873047
+      },
+      {
+        "hora_pronostico": 4,
+        "valido_para": "2026-12-31T22:00:00+00:00",
+        "viento_10m_ms": 1.2624614238739014,
+        "direccion_10m_deg": 86.51766967773438
+      },
+      {
+        "hora_pronostico": 5,
+        "valido_para": "2026-12-31T23:00:00+00:00",
+        "viento_10m_ms": 1.4571404457092285,
+        "direccion_10m_deg": 54.41706085205078
+      },
+      {
+        "hora_pronostico": 6,
+        "valido_para": "2027-01-01T00:00:00+00:00",
+        "viento_10m_ms": 3.370272159576416,
+        "direccion_10m_deg": 342.62152099609375
+      },
+      {
+        "hora_pronostico": 7,
+        "valido_para": "2027-01-01T01:00:00+00:00",
+        "viento_10m_ms": 2.462041139602661,
+        "direccion_10m_deg": 354.14288330078125
+      },
+      {
+        "hora_pronostico": 8,
+        "valido_para": "2027-01-01T02:00:00+00:00",
+        "viento_10m_ms": 1.5480854511260986,
+        "direccion_10m_deg": 7.519432067871094
+      },
+      {
+        "hora_pronostico": 9,
+        "valido_para": "2027-01-01T03:00:00+00:00",
+        "viento_10m_ms": 1.960827112197876,
+        "direccion_10m_deg": 5.337669372558594
+      },
+      {
+        "hora_pronostico": 10,
+        "valido_para": "2027-01-01T04:00:00+00:00",
+        "viento_10m_ms": 1.7891823053359985,
+        "direccion_10m_deg": 12.262397766113281
+      },
+      {
+        "hora_pronostico": 11,
+        "valido_para": "2027-01-01T05:00:00+00:00",
+        "viento_10m_ms": 2.2284884452819824,
+        "direccion_10m_deg": 1.1908111572265625
+      },
+      {
+        "hora_pronostico": 12,
+        "valido_para": "2027-01-01T06:00:00+00:00",
+        "viento_10m_ms": 2.0570178031921387,
+        "direccion_10m_deg": 0.0074920654296875
+      },
+      {
+        "hora_pronostico": 13,
+        "valido_para": "2027-01-01T07:00:00+00:00",
+        "viento_10m_ms": 2.4508063793182373,
+        "direccion_10m_deg": 3.64227294921875
+      },
+      {
+        "hora_pronostico": 14,
+        "valido_para": "2027-01-01T08:00:00+00:00",
+        "viento_10m_ms": 2.628073215484619,
+        "direccion_10m_deg": 3.9324493408203125
+      },
+      {
+        "hora_pronostico": 15,
+        "valido_para": "2027-01-01T09:00:00+00:00",
+        "viento_10m_ms": 2.80987811088562,
+        "direccion_10m_deg": 354.7616882324219
+      },
+      {
+        "hora_pronostico": 16,
+        "valido_para": "2027-01-01T10:00:00+00:00",
+        "viento_10m_ms": 3.1474311351776123,
+        "direccion_10m_deg": 352.3291015625
+      },
+      {
+        "hora_pronostico": 17,
+        "valido_para": "2027-01-01T11:00:00+00:00",
+        "viento_10m_ms": 1.9998031854629517,
+        "direccion_10m_deg": 354.64471435546875
+      },
+      {
+        "hora_pronostico": 18,
+        "valido_para": "2027-01-01T12:00:00+00:00",
+        "viento_10m_ms": 1.9644176959991455,
+        "direccion_10m_deg": 338.09417724609375
+      },
+      {
+        "hora_pronostico": 19,
+        "valido_para": "2027-01-01T13:00:00+00:00",
+        "viento_10m_ms": 0.848142147064209,
+        "direccion_10m_deg": 322.8473815917969
+      },
+      {
+        "hora_pronostico": 20,
+        "valido_para": "2027-01-01T14:00:00+00:00",
+        "viento_10m_ms": 0.7099888324737549,
+        "direccion_10m_deg": 218.9249267578125
+      },
+      {
+        "hora_pronostico": 21,
+        "valido_para": "2027-01-01T15:00:00+00:00",
+        "viento_10m_ms": 2.2589733600616455,
+        "direccion_10m_deg": 178.39649963378906
+      },
+      {
+        "hora_pronostico": 22,
+        "valido_para": "2027-01-01T16:00:00+00:00",
+        "viento_10m_ms": 3.108546733856201,
+        "direccion_10m_deg": 172.12103271484375
+      },
+      {
+        "hora_pronostico": 23,
+        "valido_para": "2027-01-01T17:00:00+00:00",
+        "viento_10m_ms": 3.345446825027466,
+        "direccion_10m_deg": 176.16485595703125
+      },
+      {
+        "hora_pronostico": 24,
+        "valido_para": "2027-01-01T18:00:00+00:00",
+        "viento_10m_ms": 3.3705103397369385,
+        "direccion_10m_deg": 161.81243896484375
+      },
+      {
+        "hora_pronostico": 25,
+        "valido_para": "2027-01-01T19:00:00+00:00",
+        "viento_10m_ms": 3.4296696186065674,
+        "direccion_10m_deg": 154.548583984375
+      },
+      {
+        "hora_pronostico": 26,
+        "valido_para": "2027-01-01T20:00:00+00:00",
+        "viento_10m_ms": 3.7579822540283203,
+        "direccion_10m_deg": 152.50869750976562
+      },
+      {
+        "hora_pronostico": 27,
+        "valido_para": "2027-01-01T21:00:00+00:00",
+        "viento_10m_ms": 3.9900944232940674,
+        "direccion_10m_deg": 150.00953674316406
+      },
+      {
+        "hora_pronostico": 28,
+        "valido_para": "2027-01-01T22:00:00+00:00",
+        "viento_10m_ms": 3.935152053833008,
+        "direccion_10m_deg": 136.55348205566406
+      },
+      {
+        "hora_pronostico": 29,
+        "valido_para": "2027-01-01T23:00:00+00:00",
+        "viento_10m_ms": 3.7703096866607666,
+        "direccion_10m_deg": 94.99317932128906
+      },
+      {
+        "hora_pronostico": 30,
+        "valido_para": "2027-01-02T00:00:00+00:00",
+        "viento_10m_ms": 2.82613468170166,
+        "direccion_10m_deg": 84.80570983886719
+      },
+      {
+        "hora_pronostico": 31,
+        "valido_para": "2027-01-02T01:00:00+00:00",
+        "viento_10m_ms": 2.7318272590637207,
+        "direccion_10m_deg": 69.86378479003906
+      },
+      {
+        "hora_pronostico": 32,
+        "valido_para": "2027-01-02T02:00:00+00:00",
+        "viento_10m_ms": 3.0755701065063477,
+        "direccion_10m_deg": 73.3542709350586
+      },
+      {
+        "hora_pronostico": 33,
+        "valido_para": "2027-01-02T03:00:00+00:00",
+        "viento_10m_ms": 3.35526967048645,
+        "direccion_10m_deg": 67.30513000488281
+      },
+      {
+        "hora_pronostico": 34,
+        "valido_para": "2027-01-02T04:00:00+00:00",
+        "viento_10m_ms": 3.3818867206573486,
+        "direccion_10m_deg": 59.62858963012695
+      },
+      {
+        "hora_pronostico": 35,
+        "valido_para": "2027-01-02T05:00:00+00:00",
+        "viento_10m_ms": 2.8147237300872803,
+        "direccion_10m_deg": 49.65452194213867
+      },
+      {
+        "hora_pronostico": 36,
+        "valido_para": "2027-01-02T06:00:00+00:00",
+        "viento_10m_ms": 2.930267810821533,
+        "direccion_10m_deg": 38.90603256225586
+      },
+      {
+        "hora_pronostico": 37,
+        "valido_para": "2027-01-02T07:00:00+00:00",
+        "viento_10m_ms": 3.4693307876586914,
+        "direccion_10m_deg": 30.321552276611328
+      },
+      {
+        "hora_pronostico": 38,
+        "valido_para": "2027-01-02T08:00:00+00:00",
+        "viento_10m_ms": 3.986571788787842,
+        "direccion_10m_deg": 28.469608306884766
+      },
+      {
+        "hora_pronostico": 39,
+        "valido_para": "2027-01-02T09:00:00+00:00",
+        "viento_10m_ms": 3.973052501678467,
+        "direccion_10m_deg": 24.282424926757812
+      },
+      {
+        "hora_pronostico": 40,
+        "valido_para": "2027-01-02T10:00:00+00:00",
+        "viento_10m_ms": 4.126479625701904,
+        "direccion_10m_deg": 21.20549774169922
+      },
+      {
+        "hora_pronostico": 41,
+        "valido_para": "2027-01-02T11:00:00+00:00",
+        "viento_10m_ms": 3.8342888355255127,
+        "direccion_10m_deg": 20.581443786621094
+      },
+      {
+        "hora_pronostico": 42,
+        "valido_para": "2027-01-02T12:00:00+00:00",
+        "viento_10m_ms": 3.966583490371704,
+        "direccion_10m_deg": 19.8604736328125
+      },
+      {
+        "hora_pronostico": 43,
+        "valido_para": "2027-01-02T13:00:00+00:00",
+        "viento_10m_ms": 3.518582344055176,
+        "direccion_10m_deg": 16.554107666015625
+      },
+      {
+        "hora_pronostico": 44,
+        "valido_para": "2027-01-02T14:00:00+00:00",
+        "viento_10m_ms": 2.7869224548339844,
+        "direccion_10m_deg": 23.72449493408203
+      },
+      {
+        "hora_pronostico": 45,
+        "valido_para": "2027-01-02T15:00:00+00:00",
+        "viento_10m_ms": 2.388079881668091,
+        "direccion_10m_deg": 30.382991790771484
+      },
+      {
+        "hora_pronostico": 46,
+        "valido_para": "2027-01-02T16:00:00+00:00",
+        "viento_10m_ms": 2.994248390197754,
+        "direccion_10m_deg": 44.531646728515625
+      },
+      {
+        "hora_pronostico": 47,
+        "valido_para": "2027-01-02T17:00:00+00:00",
+        "viento_10m_ms": 2.622995615005493,
+        "direccion_10m_deg": 60.77682876586914
+      },
+      {
+        "hora_pronostico": 48,
+        "valido_para": "2027-01-02T18:00:00+00:00",
+        "viento_10m_ms": 0.5146608948707581,
+        "direccion_10m_deg": 152.79379272460938
+      },
+      {
+        "hora_pronostico": 49,
+        "valido_para": "2027-01-02T19:00:00+00:00",
+        "viento_10m_ms": 2.327232599258423,
+        "direccion_10m_deg": 27.18614959716797
+      },
+      {
+        "hora_pronostico": 50,
+        "valido_para": "2027-01-02T20:00:00+00:00",
+        "viento_10m_ms": 3.399160385131836,
+        "direccion_10m_deg": 44.48500061035156
+      },
+      {
+        "hora_pronostico": 51,
+        "valido_para": "2027-01-02T21:00:00+00:00",
+        "viento_10m_ms": 3.5441744327545166,
+        "direccion_10m_deg": 41.449790954589844
+      },
+      {
+        "hora_pronostico": 52,
+        "valido_para": "2027-01-02T22:00:00+00:00",
+        "viento_10m_ms": 2.923724412918091,
+        "direccion_10m_deg": 42.522525787353516
+      },
+      {
+        "hora_pronostico": 53,
+        "valido_para": "2027-01-02T23:00:00+00:00",
+        "viento_10m_ms": 2.2178151607513428,
+        "direccion_10m_deg": 50.438899993896484
+      },
+      {
+        "hora_pronostico": 54,
+        "valido_para": "2027-01-03T00:00:00+00:00",
+        "viento_10m_ms": 1.6810400485992432,
+        "direccion_10m_deg": 49.0702018737793
+      },
+      {
+        "hora_pronostico": 55,
+        "valido_para": "2027-01-03T01:00:00+00:00",
+        "viento_10m_ms": 1.680025339126587,
+        "direccion_10m_deg": 56.56256103515625
+      },
+      {
+        "hora_pronostico": 56,
+        "valido_para": "2027-01-03T02:00:00+00:00",
+        "viento_10m_ms": 2.2853872776031494,
+        "direccion_10m_deg": 54.605228424072266
+      },
+      {
+        "hora_pronostico": 57,
+        "valido_para": "2027-01-03T03:00:00+00:00",
+        "viento_10m_ms": 3.591937303543091,
+        "direccion_10m_deg": 52.06710433959961
+      },
+      {
+        "hora_pronostico": 58,
+        "valido_para": "2027-01-03T04:00:00+00:00",
+        "viento_10m_ms": 4.092972278594971,
+        "direccion_10m_deg": 47.78840637207031
+      },
+      {
+        "hora_pronostico": 59,
+        "valido_para": "2027-01-03T05:00:00+00:00",
+        "viento_10m_ms": 3.9060070514678955,
+        "direccion_10m_deg": 45.76628112792969
+      },
+      {
+        "hora_pronostico": 60,
+        "valido_para": "2027-01-03T06:00:00+00:00",
+        "viento_10m_ms": 4.2963666915893555,
+        "direccion_10m_deg": 39.762107849121094
+      },
+      {
+        "hora_pronostico": 61,
+        "valido_para": "2027-01-03T07:00:00+00:00",
+        "viento_10m_ms": 4.0443878173828125,
+        "direccion_10m_deg": 34.72148895263672
+      },
+      {
+        "hora_pronostico": 62,
+        "valido_para": "2027-01-03T08:00:00+00:00",
+        "viento_10m_ms": 4.256925582885742,
+        "direccion_10m_deg": 34.08118438720703
+      },
+      {
+        "hora_pronostico": 63,
+        "valido_para": "2027-01-03T09:00:00+00:00",
+        "viento_10m_ms": 4.516173839569092,
+        "direccion_10m_deg": 26.461833953857422
+      },
+      {
+        "hora_pronostico": 64,
+        "valido_para": "2027-01-03T10:00:00+00:00",
+        "viento_10m_ms": 4.621005535125732,
+        "direccion_10m_deg": 20.072479248046875
+      },
+      {
+        "hora_pronostico": 65,
+        "valido_para": "2027-01-03T11:00:00+00:00",
+        "viento_10m_ms": 4.669098854064941,
+        "direccion_10m_deg": 21.419960021972656
+      },
+      {
+        "hora_pronostico": 66,
+        "valido_para": "2027-01-03T12:00:00+00:00",
+        "viento_10m_ms": 4.742875576019287,
+        "direccion_10m_deg": 15.247505187988281
+      },
+      {
+        "hora_pronostico": 67,
+        "valido_para": "2027-01-03T13:00:00+00:00",
+        "viento_10m_ms": 4.20028829574585,
+        "direccion_10m_deg": 13.483551025390625
+      },
+      {
+        "hora_pronostico": 68,
+        "valido_para": "2027-01-03T14:00:00+00:00",
+        "viento_10m_ms": 3.1289658546447754,
+        "direccion_10m_deg": 2.8943328857421875
+      },
+      {
+        "hora_pronostico": 69,
+        "valido_para": "2027-01-03T15:00:00+00:00",
+        "viento_10m_ms": 2.6136527061462402,
+        "direccion_10m_deg": 359.9598388671875
+      },
+      {
+        "hora_pronostico": 70,
+        "valido_para": "2027-01-03T16:00:00+00:00",
+        "viento_10m_ms": 1.6989424228668213,
+        "direccion_10m_deg": 290.7657470703125
+      },
+      {
+        "hora_pronostico": 71,
+        "valido_para": "2027-01-03T17:00:00+00:00",
+        "viento_10m_ms": 0.14489449560642242,
+        "direccion_10m_deg": 176.9144287109375
+      },
+      {
+        "hora_pronostico": 72,
+        "valido_para": "2027-01-03T18:00:00+00:00",
+        "viento_10m_ms": 1.004360556602478,
+        "direccion_10m_deg": 176.26220703125
+      }
+    ],
+    "San Fernando": [
+      {
+        "hora_pronostico": 0,
+        "valido_para": "2026-12-31T18:00:00+00:00",
+        "viento_10m_ms": 4.498260021209717,
+        "direccion_10m_deg": 60.91157913208008
+      },
+      {
+        "hora_pronostico": 1,
+        "valido_para": "2026-12-31T19:00:00+00:00",
+        "viento_10m_ms": 4.53654670715332,
+        "direccion_10m_deg": 40.68599319458008
+      },
+      {
+        "hora_pronostico": 2,
+        "valido_para": "2026-12-31T20:00:00+00:00",
+        "viento_10m_ms": 3.817028522491455,
+        "direccion_10m_deg": 17.330093383789062
+      },
+      {
+        "hora_pronostico": 3,
+        "valido_para": "2026-12-31T21:00:00+00:00",
+        "viento_10m_ms": 3.616241931915283,
+        "direccion_10m_deg": 6.0309906005859375
+      },
+      {
+        "hora_pronostico": 4,
+        "valido_para": "2026-12-31T22:00:00+00:00",
+        "viento_10m_ms": 2.653496026992798,
+        "direccion_10m_deg": 13.89752197265625
+      },
+      {
+        "hora_pronostico": 5,
+        "valido_para": "2026-12-31T23:00:00+00:00",
+        "viento_10m_ms": 1.7219473123550415,
+        "direccion_10m_deg": 17.838821411132812
+      },
+      {
+        "hora_pronostico": 6,
+        "valido_para": "2027-01-01T00:00:00+00:00",
+        "viento_10m_ms": 1.7968069314956665,
+        "direccion_10m_deg": 359.37957763671875
+      },
+      {
+        "hora_pronostico": 7,
+        "valido_para": "2027-01-01T01:00:00+00:00",
+        "viento_10m_ms": 1.311266303062439,
+        "direccion_10m_deg": 332.1951599121094
+      },
+      {
+        "hora_pronostico": 8,
+        "valido_para": "2027-01-01T02:00:00+00:00",
+        "viento_10m_ms": 0.993042528629303,
+        "direccion_10m_deg": 340.92547607421875
+      },
+      {
+        "hora_pronostico": 9,
+        "valido_para": "2027-01-01T03:00:00+00:00",
+        "viento_10m_ms": 0.9806710481643677,
+        "direccion_10m_deg": 338.6960754394531
+      },
+      {
+        "hora_pronostico": 10,
+        "valido_para": "2027-01-01T04:00:00+00:00",
+        "viento_10m_ms": 0.8433343172073364,
+        "direccion_10m_deg": 340.2347717285156
+      },
+      {
+        "hora_pronostico": 11,
+        "valido_para": "2027-01-01T05:00:00+00:00",
+        "viento_10m_ms": 0.9167692065238953,
+        "direccion_10m_deg": 344.00518798828125
+      },
+      {
+        "hora_pronostico": 12,
+        "valido_para": "2027-01-01T06:00:00+00:00",
+        "viento_10m_ms": 0.9201688766479492,
+        "direccion_10m_deg": 325.37115478515625
+      },
+      {
+        "hora_pronostico": 13,
+        "valido_para": "2027-01-01T07:00:00+00:00",
+        "viento_10m_ms": 0.7032003402709961,
+        "direccion_10m_deg": 336.87188720703125
+      },
+      {
+        "hora_pronostico": 14,
+        "valido_para": "2027-01-01T08:00:00+00:00",
+        "viento_10m_ms": 1.2341080904006958,
+        "direccion_10m_deg": 350.5694580078125
+      },
+      {
+        "hora_pronostico": 15,
+        "valido_para": "2027-01-01T09:00:00+00:00",
+        "viento_10m_ms": 1.5209100246429443,
+        "direccion_10m_deg": 344.19342041015625
+      },
+      {
+        "hora_pronostico": 16,
+        "valido_para": "2027-01-01T10:00:00+00:00",
+        "viento_10m_ms": 1.3313137292861938,
+        "direccion_10m_deg": 337.8743591308594
+      },
+      {
+        "hora_pronostico": 17,
+        "valido_para": "2027-01-01T11:00:00+00:00",
+        "viento_10m_ms": 1.4618586301803589,
+        "direccion_10m_deg": 336.8658447265625
+      },
+      {
+        "hora_pronostico": 18,
+        "valido_para": "2027-01-01T12:00:00+00:00",
+        "viento_10m_ms": 1.6370822191238403,
+        "direccion_10m_deg": 330.3907165527344
+      },
+      {
+        "hora_pronostico": 19,
+        "valido_para": "2027-01-01T13:00:00+00:00",
+        "viento_10m_ms": 1.4205750226974487,
+        "direccion_10m_deg": 330.8551025390625
+      },
+      {
+        "hora_pronostico": 20,
+        "valido_para": "2027-01-01T14:00:00+00:00",
+        "viento_10m_ms": 0.9567731022834778,
+        "direccion_10m_deg": 358.50665283203125
+      },
+      {
+        "hora_pronostico": 21,
+        "valido_para": "2027-01-01T15:00:00+00:00",
+        "viento_10m_ms": 1.751814842224121,
+        "direccion_10m_deg": 71.32917785644531
+      },
+      {
+        "hora_pronostico": 22,
+        "valido_para": "2027-01-01T16:00:00+00:00",
+        "viento_10m_ms": 2.3550496101379395,
+        "direccion_10m_deg": 84.6204605102539
+      },
+      {
+        "hora_pronostico": 23,
+        "valido_para": "2027-01-01T17:00:00+00:00",
+        "viento_10m_ms": 2.7692954540252686,
+        "direccion_10m_deg": 87.52981567382812
+      },
+      {
+        "hora_pronostico": 24,
+        "valido_para": "2027-01-01T18:00:00+00:00",
+        "viento_10m_ms": 2.755458116531372,
+        "direccion_10m_deg": 91.52876281738281
+      },
+      {
+        "hora_pronostico": 25,
+        "valido_para": "2027-01-01T19:00:00+00:00",
+        "viento_10m_ms": 2.743651866912842,
+        "direccion_10m_deg": 91.7181396484375
+      },
+      {
+        "hora_pronostico": 26,
+        "valido_para": "2027-01-01T20:00:00+00:00",
+        "viento_10m_ms": 3.5608978271484375,
+        "direccion_10m_deg": 97.52133178710938
+      },
+      {
+        "hora_pronostico": 27,
+        "valido_para": "2027-01-01T21:00:00+00:00",
+        "viento_10m_ms": 4.039189338684082,
+        "direccion_10m_deg": 102.23712921142578
+      },
+      {
+        "hora_pronostico": 28,
+        "valido_para": "2027-01-01T22:00:00+00:00",
+        "viento_10m_ms": 3.6926748752593994,
+        "direccion_10m_deg": 100.18648529052734
+      },
+      {
+        "hora_pronostico": 29,
+        "valido_para": "2027-01-01T23:00:00+00:00",
+        "viento_10m_ms": 3.817199230194092,
+        "direccion_10m_deg": 95.92650604248047
+      },
+      {
+        "hora_pronostico": 30,
+        "valido_para": "2027-01-02T00:00:00+00:00",
+        "viento_10m_ms": 4.088576316833496,
+        "direccion_10m_deg": 83.79402923583984
+      },
+      {
+        "hora_pronostico": 31,
+        "valido_para": "2027-01-02T01:00:00+00:00",
+        "viento_10m_ms": 3.73567795753479,
+        "direccion_10m_deg": 72.53126525878906
+      },
+      {
+        "hora_pronostico": 32,
+        "valido_para": "2027-01-02T02:00:00+00:00",
+        "viento_10m_ms": 4.449143886566162,
+        "direccion_10m_deg": 71.69207763671875
+      },
+      {
+        "hora_pronostico": 33,
+        "valido_para": "2027-01-02T03:00:00+00:00",
+        "viento_10m_ms": 4.721893310546875,
+        "direccion_10m_deg": 62.68327713012695
+      },
+      {
+        "hora_pronostico": 34,
+        "valido_para": "2027-01-02T04:00:00+00:00",
+        "viento_10m_ms": 4.615596771240234,
+        "direccion_10m_deg": 51.57353973388672
+      },
+      {
+        "hora_pronostico": 35,
+        "valido_para": "2027-01-02T05:00:00+00:00",
+        "viento_10m_ms": 3.803744316101074,
+        "direccion_10m_deg": 46.096107482910156
+      },
+      {
+        "hora_pronostico": 36,
+        "valido_para": "2027-01-02T06:00:00+00:00",
+        "viento_10m_ms": 2.2672829627990723,
+        "direccion_10m_deg": 32.08718490600586
+      },
+      {
+        "hora_pronostico": 37,
+        "valido_para": "2027-01-02T07:00:00+00:00",
+        "viento_10m_ms": 2.451507091522217,
+        "direccion_10m_deg": 22.869842529296875
+      },
+      {
+        "hora_pronostico": 38,
+        "valido_para": "2027-01-02T08:00:00+00:00",
+        "viento_10m_ms": 2.3922369480133057,
+        "direccion_10m_deg": 16.92205810546875
+      },
+      {
+        "hora_pronostico": 39,
+        "valido_para": "2027-01-02T09:00:00+00:00",
+        "viento_10m_ms": 2.0920939445495605,
+        "direccion_10m_deg": 11.567848205566406
+      },
+      {
+        "hora_pronostico": 40,
+        "valido_para": "2027-01-02T10:00:00+00:00",
+        "viento_10m_ms": 2.2773613929748535,
+        "direccion_10m_deg": 14.823554992675781
+      },
+      {
+        "hora_pronostico": 41,
+        "valido_para": "2027-01-02T11:00:00+00:00",
+        "viento_10m_ms": 2.9142813682556152,
+        "direccion_10m_deg": 17.281204223632812
+      },
+      {
+        "hora_pronostico": 42,
+        "valido_para": "2027-01-02T12:00:00+00:00",
+        "viento_10m_ms": 3.5021934509277344,
+        "direccion_10m_deg": 19.8074951171875
+      },
+      {
+        "hora_pronostico": 43,
+        "valido_para": "2027-01-02T13:00:00+00:00",
+        "viento_10m_ms": 3.655837059020996,
+        "direccion_10m_deg": 21.649375915527344
+      },
+      {
+        "hora_pronostico": 44,
+        "valido_para": "2027-01-02T14:00:00+00:00",
+        "viento_10m_ms": 3.6461777687072754,
+        "direccion_10m_deg": 33.5966911315918
+      },
+      {
+        "hora_pronostico": 45,
+        "valido_para": "2027-01-02T15:00:00+00:00",
+        "viento_10m_ms": 3.8114383220672607,
+        "direccion_10m_deg": 40.34971237182617
+      },
+      {
+        "hora_pronostico": 46,
+        "valido_para": "2027-01-02T16:00:00+00:00",
+        "viento_10m_ms": 3.601879835128784,
+        "direccion_10m_deg": 50.111175537109375
+      },
+      {
+        "hora_pronostico": 47,
+        "valido_para": "2027-01-02T17:00:00+00:00",
+        "viento_10m_ms": 3.2680718898773193,
+        "direccion_10m_deg": 64.36109924316406
+      },
+      {
+        "hora_pronostico": 48,
+        "valido_para": "2027-01-02T18:00:00+00:00",
+        "viento_10m_ms": 3.9670305252075195,
+        "direccion_10m_deg": 98.98503112792969
+      },
+      {
+        "hora_pronostico": 49,
+        "valido_para": "2027-01-02T19:00:00+00:00",
+        "viento_10m_ms": 4.183322906494141,
+        "direccion_10m_deg": 101.89692687988281
+      },
+      {
+        "hora_pronostico": 50,
+        "valido_para": "2027-01-02T20:00:00+00:00",
+        "viento_10m_ms": 4.709620952606201,
+        "direccion_10m_deg": 100.73963928222656
+      },
+      {
+        "hora_pronostico": 51,
+        "valido_para": "2027-01-02T21:00:00+00:00",
+        "viento_10m_ms": 5.2774224281311035,
+        "direccion_10m_deg": 95.96354675292969
+      },
+      {
+        "hora_pronostico": 52,
+        "valido_para": "2027-01-02T22:00:00+00:00",
+        "viento_10m_ms": 5.697785377502441,
+        "direccion_10m_deg": 93.14554595947266
+      },
+      {
+        "hora_pronostico": 53,
+        "valido_para": "2027-01-02T23:00:00+00:00",
+        "viento_10m_ms": 5.012315273284912,
+        "direccion_10m_deg": 87.98309326171875
+      },
+      {
+        "hora_pronostico": 54,
+        "valido_para": "2027-01-03T00:00:00+00:00",
+        "viento_10m_ms": 1.652928352355957,
+        "direccion_10m_deg": 49.57626724243164
+      },
+      {
+        "hora_pronostico": 55,
+        "valido_para": "2027-01-03T01:00:00+00:00",
+        "viento_10m_ms": 1.6448367834091187,
+        "direccion_10m_deg": 44.49367141723633
+      },
+      {
+        "hora_pronostico": 56,
+        "valido_para": "2027-01-03T02:00:00+00:00",
+        "viento_10m_ms": 2.3582839965820312,
+        "direccion_10m_deg": 44.65230941772461
+      },
+      {
+        "hora_pronostico": 57,
+        "valido_para": "2027-01-03T03:00:00+00:00",
+        "viento_10m_ms": 3.001044511795044,
+        "direccion_10m_deg": 46.306034088134766
+      },
+      {
+        "hora_pronostico": 58,
+        "valido_para": "2027-01-03T04:00:00+00:00",
+        "viento_10m_ms": 4.072241306304932,
+        "direccion_10m_deg": 44.311283111572266
+      },
+      {
+        "hora_pronostico": 59,
+        "valido_para": "2027-01-03T05:00:00+00:00",
+        "viento_10m_ms": 4.244647979736328,
+        "direccion_10m_deg": 43.045047760009766
+      },
+      {
+        "hora_pronostico": 60,
+        "valido_para": "2027-01-03T06:00:00+00:00",
+        "viento_10m_ms": 3.949230432510376,
+        "direccion_10m_deg": 38.816707611083984
+      },
+      {
+        "hora_pronostico": 61,
+        "valido_para": "2027-01-03T07:00:00+00:00",
+        "viento_10m_ms": 3.4493038654327393,
+        "direccion_10m_deg": 30.875823974609375
+      },
+      {
+        "hora_pronostico": 62,
+        "valido_para": "2027-01-03T08:00:00+00:00",
+        "viento_10m_ms": 3.3472604751586914,
+        "direccion_10m_deg": 27.98578643798828
+      },
+      {
+        "hora_pronostico": 63,
+        "valido_para": "2027-01-03T09:00:00+00:00",
+        "viento_10m_ms": 2.7495646476745605,
+        "direccion_10m_deg": 20.27374267578125
+      },
+      {
+        "hora_pronostico": 64,
+        "valido_para": "2027-01-03T10:00:00+00:00",
+        "viento_10m_ms": 2.9941704273223877,
+        "direccion_10m_deg": 18.774795532226562
+      },
+      {
+        "hora_pronostico": 65,
+        "valido_para": "2027-01-03T11:00:00+00:00",
+        "viento_10m_ms": 3.7027456760406494,
+        "direccion_10m_deg": 21.91187286376953
+      },
+      {
+        "hora_pronostico": 66,
+        "valido_para": "2027-01-03T12:00:00+00:00",
+        "viento_10m_ms": 4.387818336486816,
+        "direccion_10m_deg": 19.01624298095703
+      },
+      {
+        "hora_pronostico": 67,
+        "valido_para": "2027-01-03T13:00:00+00:00",
+        "viento_10m_ms": 3.6798670291900635,
+        "direccion_10m_deg": 21.531837463378906
+      },
+      {
+        "hora_pronostico": 68,
+        "valido_para": "2027-01-03T14:00:00+00:00",
+        "viento_10m_ms": 3.3749454021453857,
+        "direccion_10m_deg": 18.70099639892578
+      },
+      {
+        "hora_pronostico": 69,
+        "valido_para": "2027-01-03T15:00:00+00:00",
+        "viento_10m_ms": 2.4391229152679443,
+        "direccion_10m_deg": 21.422935485839844
+      },
+      {
+        "hora_pronostico": 70,
+        "valido_para": "2027-01-03T16:00:00+00:00",
+        "viento_10m_ms": 2.121253490447998,
+        "direccion_10m_deg": 34.589969635009766
+      },
+      {
+        "hora_pronostico": 71,
+        "valido_para": "2027-01-03T17:00:00+00:00",
+        "viento_10m_ms": 2.4284191131591797,
+        "direccion_10m_deg": 80.55258178710938
+      },
+      {
+        "hora_pronostico": 72,
+        "valido_para": "2027-01-03T18:00:00+00:00",
+        "viento_10m_ms": 2.6705710887908936,
+        "direccion_10m_deg": 39.67844772338867
+      }
+    ],
+    "Buenos Aires (Palermo)": [
+      {
+        "hora_pronostico": 0,
+        "valido_para": "2026-12-31T18:00:00+00:00",
+        "viento_10m_ms": 4.071249961853027,
+        "direccion_10m_deg": 51.51246643066406
+      },
+      {
+        "hora_pronostico": 1,
+        "valido_para": "2026-12-31T19:00:00+00:00",
+        "viento_10m_ms": 4.564903259277344,
+        "direccion_10m_deg": 25.837936401367188
+      },
+      {
+        "hora_pronostico": 2,
+        "valido_para": "2026-12-31T20:00:00+00:00",
+        "viento_10m_ms": 4.534326076507568,
+        "direccion_10m_deg": 7.4316253662109375
+      },
+      {
+        "hora_pronostico": 3,
+        "valido_para": "2026-12-31T21:00:00+00:00",
+        "viento_10m_ms": 4.282041549682617,
+        "direccion_10m_deg": 7.2671356201171875
+      },
+      {
+        "hora_pronostico": 4,
+        "valido_para": "2026-12-31T22:00:00+00:00",
+        "viento_10m_ms": 4.0937581062316895,
+        "direccion_10m_deg": 5.6723175048828125
+      },
+      {
+        "hora_pronostico": 5,
+        "valido_para": "2026-12-31T23:00:00+00:00",
+        "viento_10m_ms": 3.6719446182250977,
+        "direccion_10m_deg": 4.1867828369140625
+      },
+      {
+        "hora_pronostico": 6,
+        "valido_para": "2027-01-01T00:00:00+00:00",
+        "viento_10m_ms": 3.094348430633545,
+        "direccion_10m_deg": 13.972755432128906
+      },
+      {
+        "hora_pronostico": 7,
+        "valido_para": "2027-01-01T01:00:00+00:00",
+        "viento_10m_ms": 3.6113507747650146,
+        "direccion_10m_deg": 336.1523742675781
+      },
+      {
+        "hora_pronostico": 8,
+        "valido_para": "2027-01-01T02:00:00+00:00",
+        "viento_10m_ms": 2.480992317199707,
+        "direccion_10m_deg": 325.4654235839844
+      },
+      {
+        "hora_pronostico": 9,
+        "valido_para": "2027-01-01T03:00:00+00:00",
+        "viento_10m_ms": 2.2193918228149414,
+        "direccion_10m_deg": 325.9124755859375
+      },
+      {
+        "hora_pronostico": 10,
+        "valido_para": "2027-01-01T04:00:00+00:00",
+        "viento_10m_ms": 2.0757503509521484,
+        "direccion_10m_deg": 325.2537841796875
+      },
+      {
+        "hora_pronostico": 11,
+        "valido_para": "2027-01-01T05:00:00+00:00",
+        "viento_10m_ms": 2.1566128730773926,
+        "direccion_10m_deg": 325.4220275878906
+      },
+      {
+        "hora_pronostico": 12,
+        "valido_para": "2027-01-01T06:00:00+00:00",
+        "viento_10m_ms": 2.343473434448242,
+        "direccion_10m_deg": 313.7882995605469
+      },
+      {
+        "hora_pronostico": 13,
+        "valido_para": "2027-01-01T07:00:00+00:00",
+        "viento_10m_ms": 1.9887113571166992,
+        "direccion_10m_deg": 318.0567626953125
+      },
+      {
+        "hora_pronostico": 14,
+        "valido_para": "2027-01-01T08:00:00+00:00",
+        "viento_10m_ms": 2.729008436203003,
+        "direccion_10m_deg": 325.58544921875
+      },
+      {
+        "hora_pronostico": 15,
+        "valido_para": "2027-01-01T09:00:00+00:00",
+        "viento_10m_ms": 2.916511058807373,
+        "direccion_10m_deg": 327.07501220703125
+      },
+      {
+        "hora_pronostico": 16,
+        "valido_para": "2027-01-01T10:00:00+00:00",
+        "viento_10m_ms": 3.003282070159912,
+        "direccion_10m_deg": 326.6424560546875
+      },
+      {
+        "hora_pronostico": 17,
+        "valido_para": "2027-01-01T11:00:00+00:00",
+        "viento_10m_ms": 2.864518404006958,
+        "direccion_10m_deg": 328.5276184082031
+      },
+      {
+        "hora_pronostico": 18,
+        "valido_para": "2027-01-01T12:00:00+00:00",
+        "viento_10m_ms": 2.357705593109131,
+        "direccion_10m_deg": 326.8451843261719
+      },
+      {
+        "hora_pronostico": 19,
+        "valido_para": "2027-01-01T13:00:00+00:00",
+        "viento_10m_ms": 1.3893377780914307,
+        "direccion_10m_deg": 335.2073974609375
+      },
+      {
+        "hora_pronostico": 20,
+        "valido_para": "2027-01-01T14:00:00+00:00",
+        "viento_10m_ms": 1.3655946254730225,
+        "direccion_10m_deg": 20.239479064941406
+      },
+      {
+        "hora_pronostico": 21,
+        "valido_para": "2027-01-01T15:00:00+00:00",
+        "viento_10m_ms": 2.1980855464935303,
+        "direccion_10m_deg": 38.691619873046875
+      },
+      {
+        "hora_pronostico": 22,
+        "valido_para": "2027-01-01T16:00:00+00:00",
+        "viento_10m_ms": 2.291118860244751,
+        "direccion_10m_deg": 39.92494583129883
+      },
+      {
+        "hora_pronostico": 23,
+        "valido_para": "2027-01-01T17:00:00+00:00",
+        "viento_10m_ms": 1.8138446807861328,
+        "direccion_10m_deg": 66.26896667480469
+      },
+      {
+        "hora_pronostico": 24,
+        "valido_para": "2027-01-01T18:00:00+00:00",
+        "viento_10m_ms": 2.0579605102539062,
+        "direccion_10m_deg": 81.32968139648438
+      },
+      {
+        "hora_pronostico": 25,
+        "valido_para": "2027-01-01T19:00:00+00:00",
+        "viento_10m_ms": 2.3567779064178467,
+        "direccion_10m_deg": 81.11274719238281
+      },
+      {
+        "hora_pronostico": 26,
+        "valido_para": "2027-01-01T20:00:00+00:00",
+        "viento_10m_ms": 2.473145008087158,
+        "direccion_10m_deg": 80.82307434082031
+      },
+      {
+        "hora_pronostico": 27,
+        "valido_para": "2027-01-01T21:00:00+00:00",
+        "viento_10m_ms": 2.632906913757324,
+        "direccion_10m_deg": 88.49475860595703
+      },
+      {
+        "hora_pronostico": 28,
+        "valido_para": "2027-01-01T22:00:00+00:00",
+        "viento_10m_ms": 2.8162295818328857,
+        "direccion_10m_deg": 88.65666198730469
+      },
+      {
+        "hora_pronostico": 29,
+        "valido_para": "2027-01-01T23:00:00+00:00",
+        "viento_10m_ms": 3.105186700820923,
+        "direccion_10m_deg": 84.41304016113281
+      },
+      {
+        "hora_pronostico": 30,
+        "valido_para": "2027-01-02T00:00:00+00:00",
+        "viento_10m_ms": 4.046209812164307,
+        "direccion_10m_deg": 77.78812408447266
+      },
+      {
+        "hora_pronostico": 31,
+        "valido_para": "2027-01-02T01:00:00+00:00",
+        "viento_10m_ms": 4.458407402038574,
+        "direccion_10m_deg": 70.85111999511719
+      },
+      {
+        "hora_pronostico": 32,
+        "valido_para": "2027-01-02T02:00:00+00:00",
+        "viento_10m_ms": 5.560629367828369,
+        "direccion_10m_deg": 69.09910583496094
+      },
+      {
+        "hora_pronostico": 33,
+        "valido_para": "2027-01-02T03:00:00+00:00",
+        "viento_10m_ms": 5.559664249420166,
+        "direccion_10m_deg": 58.52922821044922
+      },
+      {
+        "hora_pronostico": 34,
+        "valido_para": "2027-01-02T04:00:00+00:00",
+        "viento_10m_ms": 5.101233959197998,
+        "direccion_10m_deg": 55.83616638183594
+      },
+      {
+        "hora_pronostico": 35,
+        "valido_para": "2027-01-02T05:00:00+00:00",
+        "viento_10m_ms": 5.3659467697143555,
+        "direccion_10m_deg": 46.62943649291992
+      },
+      {
+        "hora_pronostico": 36,
+        "valido_para": "2027-01-02T06:00:00+00:00",
+        "viento_10m_ms": 3.632300615310669,
+        "direccion_10m_deg": 38.983280181884766
+      },
+      {
+        "hora_pronostico": 37,
+        "valido_para": "2027-01-02T07:00:00+00:00",
+        "viento_10m_ms": 4.901193141937256,
+        "direccion_10m_deg": 21.34239959716797
+      },
+      {
+        "hora_pronostico": 38,
+        "valido_para": "2027-01-02T08:00:00+00:00",
+        "viento_10m_ms": 5.0680694580078125,
+        "direccion_10m_deg": 17.100845336914062
+      },
+      {
+        "hora_pronostico": 39,
+        "valido_para": "2027-01-02T09:00:00+00:00",
+        "viento_10m_ms": 5.150089740753174,
+        "direccion_10m_deg": 12.591018676757812
+      },
+      {
+        "hora_pronostico": 40,
+        "valido_para": "2027-01-02T10:00:00+00:00",
+        "viento_10m_ms": 4.990743637084961,
+        "direccion_10m_deg": 12.522727966308594
+      },
+      {
+        "hora_pronostico": 41,
+        "valido_para": "2027-01-02T11:00:00+00:00",
+        "viento_10m_ms": 4.591907024383545,
+        "direccion_10m_deg": 12.00921630859375
+      },
+      {
+        "hora_pronostico": 42,
+        "valido_para": "2027-01-02T12:00:00+00:00",
+        "viento_10m_ms": 4.36763334274292,
+        "direccion_10m_deg": 13.001655578613281
+      },
+      {
+        "hora_pronostico": 43,
+        "valido_para": "2027-01-02T13:00:00+00:00",
+        "viento_10m_ms": 3.6913669109344482,
+        "direccion_10m_deg": 13.897911071777344
+      },
+      {
+        "hora_pronostico": 44,
+        "valido_para": "2027-01-02T14:00:00+00:00",
+        "viento_10m_ms": 3.307779312133789,
+        "direccion_10m_deg": 19.504318237304688
+      },
+      {
+        "hora_pronostico": 45,
+        "valido_para": "2027-01-02T15:00:00+00:00",
+        "viento_10m_ms": 2.7760226726531982,
+        "direccion_10m_deg": 29.431537628173828
+      },
+      {
+        "hora_pronostico": 46,
+        "valido_para": "2027-01-02T16:00:00+00:00",
+        "viento_10m_ms": 2.2568581104278564,
+        "direccion_10m_deg": 48.78614044189453
+      },
+      {
+        "hora_pronostico": 47,
+        "valido_para": "2027-01-02T17:00:00+00:00",
+        "viento_10m_ms": 3.10805606842041,
+        "direccion_10m_deg": 93.14926147460938
+      },
+      {
+        "hora_pronostico": 48,
+        "valido_para": "2027-01-02T18:00:00+00:00",
+        "viento_10m_ms": 3.5808303356170654,
+        "direccion_10m_deg": 99.93434143066406
+      },
+      {
+        "hora_pronostico": 49,
+        "valido_para": "2027-01-02T19:00:00+00:00",
+        "viento_10m_ms": 3.8957865238189697,
+        "direccion_10m_deg": 99.29378509521484
+      },
+      {
+        "hora_pronostico": 50,
+        "valido_para": "2027-01-02T20:00:00+00:00",
+        "viento_10m_ms": 4.945591926574707,
+        "direccion_10m_deg": 94.24784851074219
+      },
+      {
+        "hora_pronostico": 51,
+        "valido_para": "2027-01-02T21:00:00+00:00",
+        "viento_10m_ms": 5.463691234588623,
+        "direccion_10m_deg": 93.4630126953125
+      },
+      {
+        "hora_pronostico": 52,
+        "valido_para": "2027-01-02T22:00:00+00:00",
+        "viento_10m_ms": 6.245864391326904,
+        "direccion_10m_deg": 92.0111312866211
+      },
+      {
+        "hora_pronostico": 53,
+        "valido_para": "2027-01-02T23:00:00+00:00",
+        "viento_10m_ms": 5.190715789794922,
+        "direccion_10m_deg": 91.68773651123047
+      },
+      {
+        "hora_pronostico": 54,
+        "valido_para": "2027-01-03T00:00:00+00:00",
+        "viento_10m_ms": 3.980623483657837,
+        "direccion_10m_deg": 78.01564025878906
+      },
+      {
+        "hora_pronostico": 55,
+        "valido_para": "2027-01-03T01:00:00+00:00",
+        "viento_10m_ms": 3.3890788555145264,
+        "direccion_10m_deg": 45.940425872802734
+      },
+      {
+        "hora_pronostico": 56,
+        "valido_para": "2027-01-03T02:00:00+00:00",
+        "viento_10m_ms": 4.759213447570801,
+        "direccion_10m_deg": 44.21106719970703
+      },
+      {
+        "hora_pronostico": 57,
+        "valido_para": "2027-01-03T03:00:00+00:00",
+        "viento_10m_ms": 5.105849266052246,
+        "direccion_10m_deg": 43.80738067626953
+      },
+      {
+        "hora_pronostico": 58,
+        "valido_para": "2027-01-03T04:00:00+00:00",
+        "viento_10m_ms": 5.201306343078613,
+        "direccion_10m_deg": 46.69892883300781
+      },
+      {
+        "hora_pronostico": 59,
+        "valido_para": "2027-01-03T05:00:00+00:00",
+        "viento_10m_ms": 5.70457649230957,
+        "direccion_10m_deg": 40.51029586791992
+      },
+      {
+        "hora_pronostico": 60,
+        "valido_para": "2027-01-03T06:00:00+00:00",
+        "viento_10m_ms": 5.6274003982543945,
+        "direccion_10m_deg": 36.69291305541992
+      },
+      {
+        "hora_pronostico": 61,
+        "valido_para": "2027-01-03T07:00:00+00:00",
+        "viento_10m_ms": 5.553761959075928,
+        "direccion_10m_deg": 31.00922393798828
+      },
+      {
+        "hora_pronostico": 62,
+        "valido_para": "2027-01-03T08:00:00+00:00",
+        "viento_10m_ms": 5.565813064575195,
+        "direccion_10m_deg": 26.37008285522461
+      },
+      {
+        "hora_pronostico": 63,
+        "valido_para": "2027-01-03T09:00:00+00:00",
+        "viento_10m_ms": 5.235351085662842,
+        "direccion_10m_deg": 19.284561157226562
+      },
+      {
+        "hora_pronostico": 64,
+        "valido_para": "2027-01-03T10:00:00+00:00",
+        "viento_10m_ms": 5.144973278045654,
+        "direccion_10m_deg": 16.488609313964844
+      },
+      {
+        "hora_pronostico": 65,
+        "valido_para": "2027-01-03T11:00:00+00:00",
+        "viento_10m_ms": 5.194765090942383,
+        "direccion_10m_deg": 19.125579833984375
+      },
+      {
+        "hora_pronostico": 66,
+        "valido_para": "2027-01-03T12:00:00+00:00",
+        "viento_10m_ms": 5.112254619598389,
+        "direccion_10m_deg": 15.851371765136719
+      },
+      {
+        "hora_pronostico": 67,
+        "valido_para": "2027-01-03T13:00:00+00:00",
+        "viento_10m_ms": 4.3868021965026855,
+        "direccion_10m_deg": 14.777969360351562
+      },
+      {
+        "hora_pronostico": 68,
+        "valido_para": "2027-01-03T14:00:00+00:00",
+        "viento_10m_ms": 3.829110860824585,
+        "direccion_10m_deg": 22.861892700195312
+      },
+      {
+        "hora_pronostico": 69,
+        "valido_para": "2027-01-03T15:00:00+00:00",
+        "viento_10m_ms": 2.6560235023498535,
+        "direccion_10m_deg": 20.066497802734375
+      },
+      {
+        "hora_pronostico": 70,
+        "valido_para": "2027-01-03T16:00:00+00:00",
+        "viento_10m_ms": 1.8772586584091187,
+        "direccion_10m_deg": 15.481170654296875
+      },
+      {
+        "hora_pronostico": 71,
+        "valido_para": "2027-01-03T17:00:00+00:00",
+        "viento_10m_ms": 1.393683671951294,
+        "direccion_10m_deg": 46.130226135253906
+      },
+      {
+        "hora_pronostico": 72,
+        "valido_para": "2027-01-03T18:00:00+00:00",
+        "viento_10m_ms": 2.0324316024780273,
+        "direccion_10m_deg": 34.283042907714844
+      }
+    ],
+    "Pilote Norden": [
+      {
+        "hora_pronostico": 0,
+        "valido_para": "2026-12-31T18:00:00+00:00",
+        "viento_10m_ms": 3.4001290798187256,
+        "direccion_10m_deg": 341.713623046875
+      },
+      {
+        "hora_pronostico": 1,
+        "valido_para": "2026-12-31T19:00:00+00:00",
+        "viento_10m_ms": 3.6648569107055664,
+        "direccion_10m_deg": 341.9480285644531
+      },
+      {
+        "hora_pronostico": 2,
+        "valido_para": "2026-12-31T20:00:00+00:00",
+        "viento_10m_ms": 3.527350664138794,
+        "direccion_10m_deg": 333.432373046875
+      },
+      {
+        "hora_pronostico": 3,
+        "valido_para": "2026-12-31T21:00:00+00:00",
+        "viento_10m_ms": 2.8143129348754883,
+        "direccion_10m_deg": 347.44110107421875
+      },
+      {
+        "hora_pronostico": 4,
+        "valido_para": "2026-12-31T22:00:00+00:00",
+        "viento_10m_ms": 2.3486168384552,
+        "direccion_10m_deg": 358.9451904296875
+      },
+      {
+        "hora_pronostico": 5,
+        "valido_para": "2026-12-31T23:00:00+00:00",
+        "viento_10m_ms": 2.1613519191741943,
+        "direccion_10m_deg": 354.4989318847656
+      },
+      {
+        "hora_pronostico": 6,
+        "valido_para": "2027-01-01T00:00:00+00:00",
+        "viento_10m_ms": 3.439723491668701,
+        "direccion_10m_deg": 7.7985382080078125
+      },
+      {
+        "hora_pronostico": 7,
+        "valido_para": "2027-01-01T01:00:00+00:00",
+        "viento_10m_ms": 4.505620002746582,
+        "direccion_10m_deg": 19.08429718017578
+      },
+      {
+        "hora_pronostico": 8,
+        "valido_para": "2027-01-01T02:00:00+00:00",
+        "viento_10m_ms": 4.158975124359131,
+        "direccion_10m_deg": 20.38885498046875
+      },
+      {
+        "hora_pronostico": 9,
+        "valido_para": "2027-01-01T03:00:00+00:00",
+        "viento_10m_ms": 3.639392137527466,
+        "direccion_10m_deg": 358.0228576660156
+      },
+      {
+        "hora_pronostico": 10,
+        "valido_para": "2027-01-01T04:00:00+00:00",
+        "viento_10m_ms": 3.5265071392059326,
+        "direccion_10m_deg": 351.45928955078125
+      },
+      {
+        "hora_pronostico": 11,
+        "valido_para": "2027-01-01T05:00:00+00:00",
+        "viento_10m_ms": 3.092001438140869,
+        "direccion_10m_deg": 348.8575134277344
+      },
+      {
+        "hora_pronostico": 12,
+        "valido_para": "2027-01-01T06:00:00+00:00",
+        "viento_10m_ms": 3.2433247566223145,
+        "direccion_10m_deg": 334.10479736328125
+      },
+      {
+        "hora_pronostico": 13,
+        "valido_para": "2027-01-01T07:00:00+00:00",
+        "viento_10m_ms": 4.294025897979736,
+        "direccion_10m_deg": 330.17510986328125
+      },
+      {
+        "hora_pronostico": 14,
+        "valido_para": "2027-01-01T08:00:00+00:00",
+        "viento_10m_ms": 4.705994129180908,
+        "direccion_10m_deg": 338.1793212890625
+      },
+      {
+        "hora_pronostico": 15,
+        "valido_para": "2027-01-01T09:00:00+00:00",
+        "viento_10m_ms": 4.9918599128723145,
+        "direccion_10m_deg": 334.4610900878906
+      },
+      {
+        "hora_pronostico": 16,
+        "valido_para": "2027-01-01T10:00:00+00:00",
+        "viento_10m_ms": 4.779020309448242,
+        "direccion_10m_deg": 332.87042236328125
+      },
+      {
+        "hora_pronostico": 17,
+        "valido_para": "2027-01-01T11:00:00+00:00",
+        "viento_10m_ms": 3.9756743907928467,
+        "direccion_10m_deg": 329.21234130859375
+      },
+      {
+        "hora_pronostico": 18,
+        "valido_para": "2027-01-01T12:00:00+00:00",
+        "viento_10m_ms": 3.2546229362487793,
+        "direccion_10m_deg": 313.5650634765625
+      },
+      {
+        "hora_pronostico": 19,
+        "valido_para": "2027-01-01T13:00:00+00:00",
+        "viento_10m_ms": 2.014616012573242,
+        "direccion_10m_deg": 296.0792541503906
+      },
+      {
+        "hora_pronostico": 20,
+        "valido_para": "2027-01-01T14:00:00+00:00",
+        "viento_10m_ms": 1.3165740966796875,
+        "direccion_10m_deg": 262.75103759765625
+      },
+      {
+        "hora_pronostico": 21,
+        "valido_para": "2027-01-01T15:00:00+00:00",
+        "viento_10m_ms": 0.9333908557891846,
+        "direccion_10m_deg": 238.9667205810547
+      },
+      {
+        "hora_pronostico": 22,
+        "valido_para": "2027-01-01T16:00:00+00:00",
+        "viento_10m_ms": 0.39431434869766235,
+        "direccion_10m_deg": 239.4368133544922
+      },
+      {
+        "hora_pronostico": 23,
+        "valido_para": "2027-01-01T17:00:00+00:00",
+        "viento_10m_ms": 0.6114887595176697,
+        "direccion_10m_deg": 174.83267211914062
+      },
+      {
+        "hora_pronostico": 24,
+        "valido_para": "2027-01-01T18:00:00+00:00",
+        "viento_10m_ms": 1.26487135887146,
+        "direccion_10m_deg": 144.89256286621094
+      },
+      {
+        "hora_pronostico": 25,
+        "valido_para": "2027-01-01T19:00:00+00:00",
+        "viento_10m_ms": 1.7294789552688599,
+        "direccion_10m_deg": 117.43104553222656
+      },
+      {
+        "hora_pronostico": 26,
+        "valido_para": "2027-01-01T20:00:00+00:00",
+        "viento_10m_ms": 1.9407527446746826,
+        "direccion_10m_deg": 99.97309112548828
+      },
+      {
+        "hora_pronostico": 27,
+        "valido_para": "2027-01-01T21:00:00+00:00",
+        "viento_10m_ms": 2.2589170932769775,
+        "direccion_10m_deg": 95.87012481689453
+      },
+      {
+        "hora_pronostico": 28,
+        "valido_para": "2027-01-01T22:00:00+00:00",
+        "viento_10m_ms": 2.501812219619751,
+        "direccion_10m_deg": 89.87944030761719
+      },
+      {
+        "hora_pronostico": 29,
+        "valido_para": "2027-01-01T23:00:00+00:00",
+        "viento_10m_ms": 2.923386573791504,
+        "direccion_10m_deg": 77.55921936035156
+      },
+      {
+        "hora_pronostico": 30,
+        "valido_para": "2027-01-02T00:00:00+00:00",
+        "viento_10m_ms": 3.8768670558929443,
+        "direccion_10m_deg": 76.22478485107422
+      },
+      {
+        "hora_pronostico": 31,
+        "valido_para": "2027-01-02T01:00:00+00:00",
+        "viento_10m_ms": 4.879515171051025,
+        "direccion_10m_deg": 72.33161163330078
+      },
+      {
+        "hora_pronostico": 32,
+        "valido_para": "2027-01-02T02:00:00+00:00",
+        "viento_10m_ms": 5.134365558624268,
+        "direccion_10m_deg": 62.299537658691406
+      },
+      {
+        "hora_pronostico": 33,
+        "valido_para": "2027-01-02T03:00:00+00:00",
+        "viento_10m_ms": 5.055253028869629,
+        "direccion_10m_deg": 55.638240814208984
+      },
+      {
+        "hora_pronostico": 34,
+        "valido_para": "2027-01-02T04:00:00+00:00",
+        "viento_10m_ms": 5.22448205947876,
+        "direccion_10m_deg": 52.941650390625
+      },
+      {
+        "hora_pronostico": 35,
+        "valido_para": "2027-01-02T05:00:00+00:00",
+        "viento_10m_ms": 5.605986595153809,
+        "direccion_10m_deg": 49.32225799560547
+      },
+      {
+        "hora_pronostico": 36,
+        "valido_para": "2027-01-02T06:00:00+00:00",
+        "viento_10m_ms": 4.562610626220703,
+        "direccion_10m_deg": 37.66802215576172
+      },
+      {
+        "hora_pronostico": 37,
+        "valido_para": "2027-01-02T07:00:00+00:00",
+        "viento_10m_ms": 4.507340908050537,
+        "direccion_10m_deg": 24.912559509277344
+      },
+      {
+        "hora_pronostico": 38,
+        "valido_para": "2027-01-02T08:00:00+00:00",
+        "viento_10m_ms": 4.762747287750244,
+        "direccion_10m_deg": 19.609764099121094
+      },
+      {
+        "hora_pronostico": 39,
+        "valido_para": "2027-01-02T09:00:00+00:00",
+        "viento_10m_ms": 4.78218412399292,
+        "direccion_10m_deg": 16.456939697265625
+      },
+      {
+        "hora_pronostico": 40,
+        "valido_para": "2027-01-02T10:00:00+00:00",
+        "viento_10m_ms": 4.539337635040283,
+        "direccion_10m_deg": 15.212394714355469
+      },
+      {
+        "hora_pronostico": 41,
+        "valido_para": "2027-01-02T11:00:00+00:00",
+        "viento_10m_ms": 3.942608118057251,
+        "direccion_10m_deg": 18.419837951660156
+      },
+      {
+        "hora_pronostico": 42,
+        "valido_para": "2027-01-02T12:00:00+00:00",
+        "viento_10m_ms": 4.011598587036133,
+        "direccion_10m_deg": 16.488479614257812
+      },
+      {
+        "hora_pronostico": 43,
+        "valido_para": "2027-01-02T13:00:00+00:00",
+        "viento_10m_ms": 3.620229482650757,
+        "direccion_10m_deg": 17.583473205566406
+      },
+      {
+        "hora_pronostico": 44,
+        "valido_para": "2027-01-02T14:00:00+00:00",
+        "viento_10m_ms": 2.285130023956299,
+        "direccion_10m_deg": 29.694194793701172
+      },
+      {
+        "hora_pronostico": 45,
+        "valido_para": "2027-01-02T15:00:00+00:00",
+        "viento_10m_ms": 2.952284336090088,
+        "direccion_10m_deg": 98.82312774658203
+      },
+      {
+        "hora_pronostico": 46,
+        "valido_para": "2027-01-02T16:00:00+00:00",
+        "viento_10m_ms": 4.379829406738281,
+        "direccion_10m_deg": 109.75069427490234
+      },
+      {
+        "hora_pronostico": 47,
+        "valido_para": "2027-01-02T17:00:00+00:00",
+        "viento_10m_ms": 4.898082733154297,
+        "direccion_10m_deg": 115.06307220458984
+      },
+      {
+        "hora_pronostico": 48,
+        "valido_para": "2027-01-02T18:00:00+00:00",
+        "viento_10m_ms": 4.914608001708984,
+        "direccion_10m_deg": 116.62348175048828
+      },
+      {
+        "hora_pronostico": 49,
+        "valido_para": "2027-01-02T19:00:00+00:00",
+        "viento_10m_ms": 5.591497421264648,
+        "direccion_10m_deg": 113.03023529052734
+      },
+      {
+        "hora_pronostico": 50,
+        "valido_para": "2027-01-02T20:00:00+00:00",
+        "viento_10m_ms": 6.067041397094727,
+        "direccion_10m_deg": 108.90506744384766
+      },
+      {
+        "hora_pronostico": 51,
+        "valido_para": "2027-01-02T21:00:00+00:00",
+        "viento_10m_ms": 6.072676658630371,
+        "direccion_10m_deg": 108.37924194335938
+      },
+      {
+        "hora_pronostico": 52,
+        "valido_para": "2027-01-02T22:00:00+00:00",
+        "viento_10m_ms": 5.523507118225098,
+        "direccion_10m_deg": 104.61810302734375
+      },
+      {
+        "hora_pronostico": 53,
+        "valido_para": "2027-01-02T23:00:00+00:00",
+        "viento_10m_ms": 4.685055732727051,
+        "direccion_10m_deg": 92.71426391601562
+      },
+      {
+        "hora_pronostico": 54,
+        "valido_para": "2027-01-03T00:00:00+00:00",
+        "viento_10m_ms": 3.750035285949707,
+        "direccion_10m_deg": 48.3286247253418
+      },
+      {
+        "hora_pronostico": 55,
+        "valido_para": "2027-01-03T01:00:00+00:00",
+        "viento_10m_ms": 3.315396308898926,
+        "direccion_10m_deg": 41.326236724853516
+      },
+      {
+        "hora_pronostico": 56,
+        "valido_para": "2027-01-03T02:00:00+00:00",
+        "viento_10m_ms": 4.269457817077637,
+        "direccion_10m_deg": 45.03084182739258
+      },
+      {
+        "hora_pronostico": 57,
+        "valido_para": "2027-01-03T03:00:00+00:00",
+        "viento_10m_ms": 5.042111873626709,
+        "direccion_10m_deg": 45.15679168701172
+      },
+      {
+        "hora_pronostico": 58,
+        "valido_para": "2027-01-03T04:00:00+00:00",
+        "viento_10m_ms": 5.475528717041016,
+        "direccion_10m_deg": 44.69819641113281
+      },
+      {
+        "hora_pronostico": 59,
+        "valido_para": "2027-01-03T05:00:00+00:00",
+        "viento_10m_ms": 5.457057952880859,
+        "direccion_10m_deg": 41.892452239990234
+      },
+      {
+        "hora_pronostico": 60,
+        "valido_para": "2027-01-03T06:00:00+00:00",
+        "viento_10m_ms": 5.420614719390869,
+        "direccion_10m_deg": 38.551578521728516
+      },
+      {
+        "hora_pronostico": 61,
+        "valido_para": "2027-01-03T07:00:00+00:00",
+        "viento_10m_ms": 5.01676607131958,
+        "direccion_10m_deg": 32.242393493652344
+      },
+      {
+        "hora_pronostico": 62,
+        "valido_para": "2027-01-03T08:00:00+00:00",
+        "viento_10m_ms": 4.906287670135498,
+        "direccion_10m_deg": 31.293380737304688
+      },
+      {
+        "hora_pronostico": 63,
+        "valido_para": "2027-01-03T09:00:00+00:00",
+        "viento_10m_ms": 4.716070652008057,
+        "direccion_10m_deg": 28.254436492919922
+      },
+      {
+        "hora_pronostico": 64,
+        "valido_para": "2027-01-03T10:00:00+00:00",
+        "viento_10m_ms": 4.501410961151123,
+        "direccion_10m_deg": 25.25072479248047
+      },
+      {
+        "hora_pronostico": 65,
+        "valido_para": "2027-01-03T11:00:00+00:00",
+        "viento_10m_ms": 4.430500507354736,
+        "direccion_10m_deg": 20.312644958496094
+      },
+      {
+        "hora_pronostico": 66,
+        "valido_para": "2027-01-03T12:00:00+00:00",
+        "viento_10m_ms": 4.374117851257324,
+        "direccion_10m_deg": 17.891502380371094
+      },
+      {
+        "hora_pronostico": 67,
+        "valido_para": "2027-01-03T13:00:00+00:00",
+        "viento_10m_ms": 4.219768524169922,
+        "direccion_10m_deg": 16.79796600341797
+      },
+      {
+        "hora_pronostico": 68,
+        "valido_para": "2027-01-03T14:00:00+00:00",
+        "viento_10m_ms": 3.022474527359009,
+        "direccion_10m_deg": 10.438796997070312
+      },
+      {
+        "hora_pronostico": 69,
+        "valido_para": "2027-01-03T15:00:00+00:00",
+        "viento_10m_ms": 0.874096155166626,
+        "direccion_10m_deg": 339.7236328125
+      },
+      {
+        "hora_pronostico": 70,
+        "valido_para": "2027-01-03T16:00:00+00:00",
+        "viento_10m_ms": 0.4347763657569885,
+        "direccion_10m_deg": 235.92356872558594
+      },
+      {
+        "hora_pronostico": 71,
+        "valido_para": "2027-01-03T17:00:00+00:00",
+        "viento_10m_ms": 1.38470458984375,
+        "direccion_10m_deg": 169.3163604736328
+      },
+      {
+        "hora_pronostico": 72,
+        "valido_para": "2027-01-03T18:00:00+00:00",
+        "viento_10m_ms": 3.2665510177612305,
+        "direccion_10m_deg": 136.47752380371094
+      }
+    ],
+    "La Plata": [
+      {
+        "hora_pronostico": 0,
+        "valido_para": "2026-12-31T18:00:00+00:00",
+        "viento_10m_ms": 4.109122276306152,
+        "direccion_10m_deg": 324.19970703125
+      },
+      {
+        "hora_pronostico": 1,
+        "valido_para": "2026-12-31T19:00:00+00:00",
+        "viento_10m_ms": 5.144862174987793,
+        "direccion_10m_deg": 335.7921142578125
+      },
+      {
+        "hora_pronostico": 2,
+        "valido_para": "2026-12-31T20:00:00+00:00",
+        "viento_10m_ms": 4.793118000030518,
+        "direccion_10m_deg": 333.9825744628906
+      },
+      {
+        "hora_pronostico": 3,
+        "valido_para": "2026-12-31T21:00:00+00:00",
+        "viento_10m_ms": 4.623200416564941,
+        "direccion_10m_deg": 340.30462646484375
+      },
+      {
+        "hora_pronostico": 4,
+        "valido_para": "2026-12-31T22:00:00+00:00",
+        "viento_10m_ms": 4.10903787612915,
+        "direccion_10m_deg": 348.0169677734375
+      },
+      {
+        "hora_pronostico": 5,
+        "valido_para": "2026-12-31T23:00:00+00:00",
+        "viento_10m_ms": 2.503818988800049,
+        "direccion_10m_deg": 355.23944091796875
+      },
+      {
+        "hora_pronostico": 6,
+        "valido_para": "2027-01-01T00:00:00+00:00",
+        "viento_10m_ms": 2.4449617862701416,
+        "direccion_10m_deg": 357.5064697265625
+      },
+      {
+        "hora_pronostico": 7,
+        "valido_para": "2027-01-01T01:00:00+00:00",
+        "viento_10m_ms": 3.4266557693481445,
+        "direccion_10m_deg": 6.825523376464844
+      },
+      {
+        "hora_pronostico": 8,
+        "valido_para": "2027-01-01T02:00:00+00:00",
+        "viento_10m_ms": 3.3280718326568604,
+        "direccion_10m_deg": 14.820259094238281
+      },
+      {
+        "hora_pronostico": 9,
+        "valido_para": "2027-01-01T03:00:00+00:00",
+        "viento_10m_ms": 3.2945621013641357,
+        "direccion_10m_deg": 5.818382263183594
+      },
+      {
+        "hora_pronostico": 10,
+        "valido_para": "2027-01-01T04:00:00+00:00",
+        "viento_10m_ms": 3.191772222518921,
+        "direccion_10m_deg": 349.75
+      },
+      {
+        "hora_pronostico": 11,
+        "valido_para": "2027-01-01T05:00:00+00:00",
+        "viento_10m_ms": 3.353135108947754,
+        "direccion_10m_deg": 342.9481201171875
+      },
+      {
+        "hora_pronostico": 12,
+        "valido_para": "2027-01-01T06:00:00+00:00",
+        "viento_10m_ms": 2.4522645473480225,
+        "direccion_10m_deg": 316.6462097167969
+      },
+      {
+        "hora_pronostico": 13,
+        "valido_para": "2027-01-01T07:00:00+00:00",
+        "viento_10m_ms": 1.4043384790420532,
+        "direccion_10m_deg": 298.9627685546875
+      },
+      {
+        "hora_pronostico": 14,
+        "valido_para": "2027-01-01T08:00:00+00:00",
+        "viento_10m_ms": 3.0199685096740723,
+        "direccion_10m_deg": 318.98382568359375
+      },
+      {
+        "hora_pronostico": 15,
+        "valido_para": "2027-01-01T09:00:00+00:00",
+        "viento_10m_ms": 3.4439353942871094,
+        "direccion_10m_deg": 323.8047180175781
+      },
+      {
+        "hora_pronostico": 16,
+        "valido_para": "2027-01-01T10:00:00+00:00",
+        "viento_10m_ms": 4.2953948974609375,
+        "direccion_10m_deg": 320.609375
+      },
+      {
+        "hora_pronostico": 17,
+        "valido_para": "2027-01-01T11:00:00+00:00",
+        "viento_10m_ms": 3.989384412765503,
+        "direccion_10m_deg": 318.3868408203125
+      },
+      {
+        "hora_pronostico": 18,
+        "valido_para": "2027-01-01T12:00:00+00:00",
+        "viento_10m_ms": 3.2654831409454346,
+        "direccion_10m_deg": 308.08203125
+      },
+      {
+        "hora_pronostico": 19,
+        "valido_para": "2027-01-01T13:00:00+00:00",
+        "viento_10m_ms": 2.191385507583618,
+        "direccion_10m_deg": 297.974853515625
+      },
+      {
+        "hora_pronostico": 20,
+        "valido_para": "2027-01-01T14:00:00+00:00",
+        "viento_10m_ms": 1.8063929080963135,
+        "direccion_10m_deg": 309.66741943359375
+      },
+      {
+        "hora_pronostico": 21,
+        "valido_para": "2027-01-01T15:00:00+00:00",
+        "viento_10m_ms": 2.5960214138031006,
+        "direccion_10m_deg": 335.8388977050781
+      },
+      {
+        "hora_pronostico": 22,
+        "valido_para": "2027-01-01T16:00:00+00:00",
+        "viento_10m_ms": 2.8162851333618164,
+        "direccion_10m_deg": 350.23834228515625
+      },
+      {
+        "hora_pronostico": 23,
+        "valido_para": "2027-01-01T17:00:00+00:00",
+        "viento_10m_ms": 2.469447612762451,
+        "direccion_10m_deg": 6.7057037353515625
+      },
+      {
+        "hora_pronostico": 24,
+        "valido_para": "2027-01-01T18:00:00+00:00",
+        "viento_10m_ms": 1.794783353805542,
+        "direccion_10m_deg": 31.611934661865234
+      },
+      {
+        "hora_pronostico": 25,
+        "valido_para": "2027-01-01T19:00:00+00:00",
+        "viento_10m_ms": 2.0986521244049072,
+        "direccion_10m_deg": 44.149593353271484
+      },
+      {
+        "hora_pronostico": 26,
+        "valido_para": "2027-01-01T20:00:00+00:00",
+        "viento_10m_ms": 2.365605592727661,
+        "direccion_10m_deg": 43.77473449707031
+      },
+      {
+        "hora_pronostico": 27,
+        "valido_para": "2027-01-01T21:00:00+00:00",
+        "viento_10m_ms": 2.3913519382476807,
+        "direccion_10m_deg": 43.8873176574707
+      },
+      {
+        "hora_pronostico": 28,
+        "valido_para": "2027-01-01T22:00:00+00:00",
+        "viento_10m_ms": 2.194758653640747,
+        "direccion_10m_deg": 46.91900634765625
+      },
+      {
+        "hora_pronostico": 29,
+        "valido_para": "2027-01-01T23:00:00+00:00",
+        "viento_10m_ms": 1.932739019393921,
+        "direccion_10m_deg": 60.967002868652344
+      },
+      {
+        "hora_pronostico": 30,
+        "valido_para": "2027-01-02T00:00:00+00:00",
+        "viento_10m_ms": 2.52583384513855,
+        "direccion_10m_deg": 79.54733276367188
+      },
+      {
+        "hora_pronostico": 31,
+        "valido_para": "2027-01-02T01:00:00+00:00",
+        "viento_10m_ms": 3.7752530574798584,
+        "direccion_10m_deg": 81.09185028076172
+      },
+      {
+        "hora_pronostico": 32,
+        "valido_para": "2027-01-02T02:00:00+00:00",
+        "viento_10m_ms": 3.762993574142456,
+        "direccion_10m_deg": 71.02836608886719
+      },
+      {
+        "hora_pronostico": 33,
+        "valido_para": "2027-01-02T03:00:00+00:00",
+        "viento_10m_ms": 4.133360385894775,
+        "direccion_10m_deg": 54.508270263671875
+      },
+      {
+        "hora_pronostico": 34,
+        "valido_para": "2027-01-02T04:00:00+00:00",
+        "viento_10m_ms": 4.033830165863037,
+        "direccion_10m_deg": 52.21860122680664
+      },
+      {
+        "hora_pronostico": 35,
+        "valido_para": "2027-01-02T05:00:00+00:00",
+        "viento_10m_ms": 4.670787811279297,
+        "direccion_10m_deg": 45.152244567871094
+      },
+      {
+        "hora_pronostico": 36,
+        "valido_para": "2027-01-02T06:00:00+00:00",
+        "viento_10m_ms": 4.8397064208984375,
+        "direccion_10m_deg": 33.52809143066406
+      },
+      {
+        "hora_pronostico": 37,
+        "valido_para": "2027-01-02T07:00:00+00:00",
+        "viento_10m_ms": 4.704505443572998,
+        "direccion_10m_deg": 22.11297607421875
+      },
+      {
+        "hora_pronostico": 38,
+        "valido_para": "2027-01-02T08:00:00+00:00",
+        "viento_10m_ms": 4.12269401550293,
+        "direccion_10m_deg": 15.454742431640625
+      },
+      {
+        "hora_pronostico": 39,
+        "valido_para": "2027-01-02T09:00:00+00:00",
+        "viento_10m_ms": 3.7943320274353027,
+        "direccion_10m_deg": 11.802711486816406
+      },
+      {
+        "hora_pronostico": 40,
+        "valido_para": "2027-01-02T10:00:00+00:00",
+        "viento_10m_ms": 4.04335355758667,
+        "direccion_10m_deg": 12.45037841796875
+      },
+      {
+        "hora_pronostico": 41,
+        "valido_para": "2027-01-02T11:00:00+00:00",
+        "viento_10m_ms": 3.790477752685547,
+        "direccion_10m_deg": 11.762313842773438
+      },
+      {
+        "hora_pronostico": 42,
+        "valido_para": "2027-01-02T12:00:00+00:00",
+        "viento_10m_ms": 3.6195168495178223,
+        "direccion_10m_deg": 10.270172119140625
+      },
+      {
+        "hora_pronostico": 43,
+        "valido_para": "2027-01-02T13:00:00+00:00",
+        "viento_10m_ms": 3.402353286743164,
+        "direccion_10m_deg": 11.237960815429688
+      },
+      {
+        "hora_pronostico": 44,
+        "valido_para": "2027-01-02T14:00:00+00:00",
+        "viento_10m_ms": 2.9064111709594727,
+        "direccion_10m_deg": 26.560317993164062
+      },
+      {
+        "hora_pronostico": 45,
+        "valido_para": "2027-01-02T15:00:00+00:00",
+        "viento_10m_ms": 3.149886131286621,
+        "direccion_10m_deg": 56.89482879638672
+      },
+      {
+        "hora_pronostico": 46,
+        "valido_para": "2027-01-02T16:00:00+00:00",
+        "viento_10m_ms": 3.4091274738311768,
+        "direccion_10m_deg": 85.04170227050781
+      },
+      {
+        "hora_pronostico": 47,
+        "valido_para": "2027-01-02T17:00:00+00:00",
+        "viento_10m_ms": 3.5611324310302734,
+        "direccion_10m_deg": 88.91668701171875
+      },
+      {
+        "hora_pronostico": 48,
+        "valido_para": "2027-01-02T18:00:00+00:00",
+        "viento_10m_ms": 3.6459364891052246,
+        "direccion_10m_deg": 95.59773254394531
+      },
+      {
+        "hora_pronostico": 49,
+        "valido_para": "2027-01-02T19:00:00+00:00",
+        "viento_10m_ms": 4.154890537261963,
+        "direccion_10m_deg": 98.05216979980469
+      },
+      {
+        "hora_pronostico": 50,
+        "valido_para": "2027-01-02T20:00:00+00:00",
+        "viento_10m_ms": 5.222844123840332,
+        "direccion_10m_deg": 97.6044692993164
+      },
+      {
+        "hora_pronostico": 51,
+        "valido_para": "2027-01-02T21:00:00+00:00",
+        "viento_10m_ms": 5.369190692901611,
+        "direccion_10m_deg": 99.58934020996094
+      },
+      {
+        "hora_pronostico": 52,
+        "valido_para": "2027-01-02T22:00:00+00:00",
+        "viento_10m_ms": 4.991532325744629,
+        "direccion_10m_deg": 99.93846130371094
+      },
+      {
+        "hora_pronostico": 53,
+        "valido_para": "2027-01-02T23:00:00+00:00",
+        "viento_10m_ms": 5.4945831298828125,
+        "direccion_10m_deg": 93.88323211669922
+      },
+      {
+        "hora_pronostico": 54,
+        "valido_para": "2027-01-03T00:00:00+00:00",
+        "viento_10m_ms": 3.700014114379883,
+        "direccion_10m_deg": 78.0465087890625
+      },
+      {
+        "hora_pronostico": 55,
+        "valido_para": "2027-01-03T01:00:00+00:00",
+        "viento_10m_ms": 4.179282188415527,
+        "direccion_10m_deg": 42.911251068115234
+      },
+      {
+        "hora_pronostico": 56,
+        "valido_para": "2027-01-03T02:00:00+00:00",
+        "viento_10m_ms": 4.253128528594971,
+        "direccion_10m_deg": 46.61708450317383
+      },
+      {
+        "hora_pronostico": 57,
+        "valido_para": "2027-01-03T03:00:00+00:00",
+        "viento_10m_ms": 5.2169599533081055,
+        "direccion_10m_deg": 39.571563720703125
+      },
+      {
+        "hora_pronostico": 58,
+        "valido_para": "2027-01-03T04:00:00+00:00",
+        "viento_10m_ms": 5.505609035491943,
+        "direccion_10m_deg": 39.09611129760742
+      },
+      {
+        "hora_pronostico": 59,
+        "valido_para": "2027-01-03T05:00:00+00:00",
+        "viento_10m_ms": 5.4261016845703125,
+        "direccion_10m_deg": 38.56291198730469
+      },
+      {
+        "hora_pronostico": 60,
+        "valido_para": "2027-01-03T06:00:00+00:00",
+        "viento_10m_ms": 5.5021772384643555,
+        "direccion_10m_deg": 34.731754302978516
+      },
+      {
+        "hora_pronostico": 61,
+        "valido_para": "2027-01-03T07:00:00+00:00",
+        "viento_10m_ms": 5.111924171447754,
+        "direccion_10m_deg": 30.71105194091797
+      },
+      {
+        "hora_pronostico": 62,
+        "valido_para": "2027-01-03T08:00:00+00:00",
+        "viento_10m_ms": 4.760168552398682,
+        "direccion_10m_deg": 27.275318145751953
+      },
+      {
+        "hora_pronostico": 63,
+        "valido_para": "2027-01-03T09:00:00+00:00",
+        "viento_10m_ms": 4.632328510284424,
+        "direccion_10m_deg": 24.97197723388672
+      },
+      {
+        "hora_pronostico": 64,
+        "valido_para": "2027-01-03T10:00:00+00:00",
+        "viento_10m_ms": 4.554915904998779,
+        "direccion_10m_deg": 19.99896240234375
+      },
+      {
+        "hora_pronostico": 65,
+        "valido_para": "2027-01-03T11:00:00+00:00",
+        "viento_10m_ms": 4.689493656158447,
+        "direccion_10m_deg": 15.353446960449219
+      },
+      {
+        "hora_pronostico": 66,
+        "valido_para": "2027-01-03T12:00:00+00:00",
+        "viento_10m_ms": 4.2804274559021,
+        "direccion_10m_deg": 14.57489013671875
+      },
+      {
+        "hora_pronostico": 67,
+        "valido_para": "2027-01-03T13:00:00+00:00",
+        "viento_10m_ms": 3.9276070594787598,
+        "direccion_10m_deg": 16.415489196777344
+      },
+      {
+        "hora_pronostico": 68,
+        "valido_para": "2027-01-03T14:00:00+00:00",
+        "viento_10m_ms": 3.53544282913208,
+        "direccion_10m_deg": 17.437110900878906
+      },
+      {
+        "hora_pronostico": 69,
+        "valido_para": "2027-01-03T15:00:00+00:00",
+        "viento_10m_ms": 2.424833297729492,
+        "direccion_10m_deg": 38.934844970703125
+      },
+      {
+        "hora_pronostico": 70,
+        "valido_para": "2027-01-03T16:00:00+00:00",
+        "viento_10m_ms": 1.325920581817627,
+        "direccion_10m_deg": 49.40936279296875
+      },
+      {
+        "hora_pronostico": 71,
+        "valido_para": "2027-01-03T17:00:00+00:00",
+        "viento_10m_ms": 0.8620567321777344,
+        "direccion_10m_deg": 62.88956069946289
+      },
+      {
+        "hora_pronostico": 72,
+        "valido_para": "2027-01-03T18:00:00+00:00",
+        "viento_10m_ms": 1.4542429447174072,
+        "direccion_10m_deg": 92.0791015625
+      }
+    ],
+    "Atalaya": [
+      {
+        "hora_pronostico": 0,
+        "valido_para": "2026-12-31T18:00:00+00:00",
+        "viento_10m_ms": 3.0208663940429688,
+        "direccion_10m_deg": 229.14505004882812
+      },
+      {
+        "hora_pronostico": 1,
+        "valido_para": "2026-12-31T19:00:00+00:00",
+        "viento_10m_ms": 6.3298234939575195,
+        "direccion_10m_deg": 346.2602233886719
+      },
+      {
+        "hora_pronostico": 2,
+        "valido_para": "2026-12-31T20:00:00+00:00",
+        "viento_10m_ms": 5.905158519744873,
+        "direccion_10m_deg": 344.9391784667969
+      },
+      {
+        "hora_pronostico": 3,
+        "valido_para": "2026-12-31T21:00:00+00:00",
+        "viento_10m_ms": 5.226648807525635,
+        "direccion_10m_deg": 350.95965576171875
+      },
+      {
+        "hora_pronostico": 4,
+        "valido_para": "2026-12-31T22:00:00+00:00",
+        "viento_10m_ms": 5.322806358337402,
+        "direccion_10m_deg": 0.33260345458984375
+      },
+      {
+        "hora_pronostico": 5,
+        "valido_para": "2026-12-31T23:00:00+00:00",
+        "viento_10m_ms": 4.517531871795654,
+        "direccion_10m_deg": 16.03215789794922
+      },
+      {
+        "hora_pronostico": 6,
+        "valido_para": "2027-01-01T00:00:00+00:00",
+        "viento_10m_ms": 4.094804763793945,
+        "direccion_10m_deg": 14.774093627929688
+      },
+      {
+        "hora_pronostico": 7,
+        "valido_para": "2027-01-01T01:00:00+00:00",
+        "viento_10m_ms": 3.4755823612213135,
+        "direccion_10m_deg": 7.8647003173828125
+      },
+      {
+        "hora_pronostico": 8,
+        "valido_para": "2027-01-01T02:00:00+00:00",
+        "viento_10m_ms": 4.136622428894043,
+        "direccion_10m_deg": 10.930160522460938
+      },
+      {
+        "hora_pronostico": 9,
+        "valido_para": "2027-01-01T03:00:00+00:00",
+        "viento_10m_ms": 3.8055007457733154,
+        "direccion_10m_deg": 1.4839935302734375
+      },
+      {
+        "hora_pronostico": 10,
+        "valido_para": "2027-01-01T04:00:00+00:00",
+        "viento_10m_ms": 4.475298881530762,
+        "direccion_10m_deg": 359.324951171875
+      },
+      {
+        "hora_pronostico": 11,
+        "valido_para": "2027-01-01T05:00:00+00:00",
+        "viento_10m_ms": 5.266739368438721,
+        "direccion_10m_deg": 353.73773193359375
+      },
+      {
+        "hora_pronostico": 12,
+        "valido_para": "2027-01-01T06:00:00+00:00",
+        "viento_10m_ms": 3.766296625137329,
+        "direccion_10m_deg": 327.98516845703125
+      },
+      {
+        "hora_pronostico": 13,
+        "valido_para": "2027-01-01T07:00:00+00:00",
+        "viento_10m_ms": 2.198808431625366,
+        "direccion_10m_deg": 311.2928771972656
+      },
+      {
+        "hora_pronostico": 14,
+        "valido_para": "2027-01-01T08:00:00+00:00",
+        "viento_10m_ms": 1.7998852729797363,
+        "direccion_10m_deg": 299.2565612792969
+      },
+      {
+        "hora_pronostico": 15,
+        "valido_para": "2027-01-01T09:00:00+00:00",
+        "viento_10m_ms": 1.3943661451339722,
+        "direccion_10m_deg": 288.4467468261719
+      },
+      {
+        "hora_pronostico": 16,
+        "valido_para": "2027-01-01T10:00:00+00:00",
+        "viento_10m_ms": 2.064819812774658,
+        "direccion_10m_deg": 301.9322204589844
+      },
+      {
+        "hora_pronostico": 17,
+        "valido_para": "2027-01-01T11:00:00+00:00",
+        "viento_10m_ms": 2.617642641067505,
+        "direccion_10m_deg": 298.76373291015625
+      },
+      {
+        "hora_pronostico": 18,
+        "valido_para": "2027-01-01T12:00:00+00:00",
+        "viento_10m_ms": 3.6943109035491943,
+        "direccion_10m_deg": 293.492431640625
+      },
+      {
+        "hora_pronostico": 19,
+        "valido_para": "2027-01-01T13:00:00+00:00",
+        "viento_10m_ms": 2.8773584365844727,
+        "direccion_10m_deg": 271.4861145019531
+      },
+      {
+        "hora_pronostico": 20,
+        "valido_para": "2027-01-01T14:00:00+00:00",
+        "viento_10m_ms": 2.5666301250457764,
+        "direccion_10m_deg": 283.88372802734375
+      },
+      {
+        "hora_pronostico": 21,
+        "valido_para": "2027-01-01T15:00:00+00:00",
+        "viento_10m_ms": 2.7917962074279785,
+        "direccion_10m_deg": 313.197265625
+      },
+      {
+        "hora_pronostico": 22,
+        "valido_para": "2027-01-01T16:00:00+00:00",
+        "viento_10m_ms": 4.548403263092041,
+        "direccion_10m_deg": 349.16766357421875
+      },
+      {
+        "hora_pronostico": 23,
+        "valido_para": "2027-01-01T17:00:00+00:00",
+        "viento_10m_ms": 4.942568302154541,
+        "direccion_10m_deg": 352.3673095703125
+      },
+      {
+        "hora_pronostico": 24,
+        "valido_para": "2027-01-01T18:00:00+00:00",
+        "viento_10m_ms": 4.887458801269531,
+        "direccion_10m_deg": 359.3395080566406
+      },
+      {
+        "hora_pronostico": 25,
+        "valido_para": "2027-01-01T19:00:00+00:00",
+        "viento_10m_ms": 3.9592864513397217,
+        "direccion_10m_deg": 9.198249816894531
+      },
+      {
+        "hora_pronostico": 26,
+        "valido_para": "2027-01-01T20:00:00+00:00",
+        "viento_10m_ms": 3.5097827911376953,
+        "direccion_10m_deg": 20.39250946044922
+      },
+      {
+        "hora_pronostico": 27,
+        "valido_para": "2027-01-01T21:00:00+00:00",
+        "viento_10m_ms": 3.1635489463806152,
+        "direccion_10m_deg": 42.08889389038086
+      },
+      {
+        "hora_pronostico": 28,
+        "valido_para": "2027-01-01T22:00:00+00:00",
+        "viento_10m_ms": 3.671199321746826,
+        "direccion_10m_deg": 74.74065399169922
+      },
+      {
+        "hora_pronostico": 29,
+        "valido_para": "2027-01-01T23:00:00+00:00",
+        "viento_10m_ms": 3.1467862129211426,
+        "direccion_10m_deg": 77.51091003417969
+      },
+      {
+        "hora_pronostico": 30,
+        "valido_para": "2027-01-02T00:00:00+00:00",
+        "viento_10m_ms": 4.556522846221924,
+        "direccion_10m_deg": 86.5641860961914
+      },
+      {
+        "hora_pronostico": 31,
+        "valido_para": "2027-01-02T01:00:00+00:00",
+        "viento_10m_ms": 4.710761070251465,
+        "direccion_10m_deg": 79.50682067871094
+      },
+      {
+        "hora_pronostico": 32,
+        "valido_para": "2027-01-02T02:00:00+00:00",
+        "viento_10m_ms": 4.593276023864746,
+        "direccion_10m_deg": 69.29562377929688
+      },
+      {
+        "hora_pronostico": 33,
+        "valido_para": "2027-01-02T03:00:00+00:00",
+        "viento_10m_ms": 4.256617546081543,
+        "direccion_10m_deg": 59.95728302001953
+      },
+      {
+        "hora_pronostico": 34,
+        "valido_para": "2027-01-02T04:00:00+00:00",
+        "viento_10m_ms": 4.532285213470459,
+        "direccion_10m_deg": 52.52860641479492
+      },
+      {
+        "hora_pronostico": 35,
+        "valido_para": "2027-01-02T05:00:00+00:00",
+        "viento_10m_ms": 4.340797424316406,
+        "direccion_10m_deg": 42.502952575683594
+      },
+      {
+        "hora_pronostico": 36,
+        "valido_para": "2027-01-02T06:00:00+00:00",
+        "viento_10m_ms": 5.960747718811035,
+        "direccion_10m_deg": 27.59714126586914
+      },
+      {
+        "hora_pronostico": 37,
+        "valido_para": "2027-01-02T07:00:00+00:00",
+        "viento_10m_ms": 5.532277584075928,
+        "direccion_10m_deg": 16.96294403076172
+      },
+      {
+        "hora_pronostico": 38,
+        "valido_para": "2027-01-02T08:00:00+00:00",
+        "viento_10m_ms": 5.096137046813965,
+        "direccion_10m_deg": 10.111160278320312
+      },
+      {
+        "hora_pronostico": 39,
+        "valido_para": "2027-01-02T09:00:00+00:00",
+        "viento_10m_ms": 4.462644100189209,
+        "direccion_10m_deg": 5.1627197265625
+      },
+      {
+        "hora_pronostico": 40,
+        "valido_para": "2027-01-02T10:00:00+00:00",
+        "viento_10m_ms": 4.366835117340088,
+        "direccion_10m_deg": 5.168754577636719
+      },
+      {
+        "hora_pronostico": 41,
+        "valido_para": "2027-01-02T11:00:00+00:00",
+        "viento_10m_ms": 4.4228644371032715,
+        "direccion_10m_deg": 4.281646728515625
+      },
+      {
+        "hora_pronostico": 42,
+        "valido_para": "2027-01-02T12:00:00+00:00",
+        "viento_10m_ms": 4.686334133148193,
+        "direccion_10m_deg": 5.868560791015625
+      },
+      {
+        "hora_pronostico": 43,
+        "valido_para": "2027-01-02T13:00:00+00:00",
+        "viento_10m_ms": 4.312047958374023,
+        "direccion_10m_deg": 8.523262023925781
+      },
+      {
+        "hora_pronostico": 44,
+        "valido_para": "2027-01-02T14:00:00+00:00",
+        "viento_10m_ms": 3.763744592666626,
+        "direccion_10m_deg": 16.241775512695312
+      },
+      {
+        "hora_pronostico": 45,
+        "valido_para": "2027-01-02T15:00:00+00:00",
+        "viento_10m_ms": 3.48264741897583,
+        "direccion_10m_deg": 39.06185531616211
+      },
+      {
+        "hora_pronostico": 46,
+        "valido_para": "2027-01-02T16:00:00+00:00",
+        "viento_10m_ms": 3.3170175552368164,
+        "direccion_10m_deg": 47.88359832763672
+      },
+      {
+        "hora_pronostico": 47,
+        "valido_para": "2027-01-02T17:00:00+00:00",
+        "viento_10m_ms": 3.3358004093170166,
+        "direccion_10m_deg": 72.1300048828125
+      },
+      {
+        "hora_pronostico": 48,
+        "valido_para": "2027-01-02T18:00:00+00:00",
+        "viento_10m_ms": 3.611156463623047,
+        "direccion_10m_deg": 89.31888580322266
+      },
+      {
+        "hora_pronostico": 49,
+        "valido_para": "2027-01-02T19:00:00+00:00",
+        "viento_10m_ms": 5.141325950622559,
+        "direccion_10m_deg": 97.00309753417969
+      },
+      {
+        "hora_pronostico": 50,
+        "valido_para": "2027-01-02T20:00:00+00:00",
+        "viento_10m_ms": 5.660177230834961,
+        "direccion_10m_deg": 99.2897720336914
+      },
+      {
+        "hora_pronostico": 51,
+        "valido_para": "2027-01-02T21:00:00+00:00",
+        "viento_10m_ms": 5.641925811767578,
+        "direccion_10m_deg": 97.98775482177734
+      },
+      {
+        "hora_pronostico": 52,
+        "valido_para": "2027-01-02T22:00:00+00:00",
+        "viento_10m_ms": 6.800964832305908,
+        "direccion_10m_deg": 91.98383331298828
+      },
+      {
+        "hora_pronostico": 53,
+        "valido_para": "2027-01-02T23:00:00+00:00",
+        "viento_10m_ms": 6.782741546630859,
+        "direccion_10m_deg": 84.56044006347656
+      },
+      {
+        "hora_pronostico": 54,
+        "valido_para": "2027-01-03T00:00:00+00:00",
+        "viento_10m_ms": 6.867164611816406,
+        "direccion_10m_deg": 73.39334869384766
+      },
+      {
+        "hora_pronostico": 55,
+        "valido_para": "2027-01-03T01:00:00+00:00",
+        "viento_10m_ms": 5.2135844230651855,
+        "direccion_10m_deg": 61.322208404541016
+      },
+      {
+        "hora_pronostico": 56,
+        "valido_para": "2027-01-03T02:00:00+00:00",
+        "viento_10m_ms": 5.697286128997803,
+        "direccion_10m_deg": 42.3311653137207
+      },
+      {
+        "hora_pronostico": 57,
+        "valido_para": "2027-01-03T03:00:00+00:00",
+        "viento_10m_ms": 5.756428241729736,
+        "direccion_10m_deg": 31.618877410888672
+      },
+      {
+        "hora_pronostico": 58,
+        "valido_para": "2027-01-03T04:00:00+00:00",
+        "viento_10m_ms": 6.334331035614014,
+        "direccion_10m_deg": 33.5849609375
+      },
+      {
+        "hora_pronostico": 59,
+        "valido_para": "2027-01-03T05:00:00+00:00",
+        "viento_10m_ms": 6.09702205657959,
+        "direccion_10m_deg": 32.34357452392578
+      },
+      {
+        "hora_pronostico": 60,
+        "valido_para": "2027-01-03T06:00:00+00:00",
+        "viento_10m_ms": 6.23176383972168,
+        "direccion_10m_deg": 28.370262145996094
+      },
+      {
+        "hora_pronostico": 61,
+        "valido_para": "2027-01-03T07:00:00+00:00",
+        "viento_10m_ms": 6.368038177490234,
+        "direccion_10m_deg": 25.54448699951172
+      },
+      {
+        "hora_pronostico": 62,
+        "valido_para": "2027-01-03T08:00:00+00:00",
+        "viento_10m_ms": 6.078460216522217,
+        "direccion_10m_deg": 22.962486267089844
+      },
+      {
+        "hora_pronostico": 63,
+        "valido_para": "2027-01-03T09:00:00+00:00",
+        "viento_10m_ms": 5.833129405975342,
+        "direccion_10m_deg": 20.293594360351562
+      },
+      {
+        "hora_pronostico": 64,
+        "valido_para": "2027-01-03T10:00:00+00:00",
+        "viento_10m_ms": 5.895569324493408,
+        "direccion_10m_deg": 12.875984191894531
+      },
+      {
+        "hora_pronostico": 65,
+        "valido_para": "2027-01-03T11:00:00+00:00",
+        "viento_10m_ms": 6.041451930999756,
+        "direccion_10m_deg": 9.348190307617188
+      },
+      {
+        "hora_pronostico": 66,
+        "valido_para": "2027-01-03T12:00:00+00:00",
+        "viento_10m_ms": 5.751410007476807,
+        "direccion_10m_deg": 10.415824890136719
+      },
+      {
+        "hora_pronostico": 67,
+        "valido_para": "2027-01-03T13:00:00+00:00",
+        "viento_10m_ms": 5.5352864265441895,
+        "direccion_10m_deg": 11.509178161621094
+      },
+      {
+        "hora_pronostico": 68,
+        "valido_para": "2027-01-03T14:00:00+00:00",
+        "viento_10m_ms": 4.673491477966309,
+        "direccion_10m_deg": 16.300277709960938
+      },
+      {
+        "hora_pronostico": 69,
+        "valido_para": "2027-01-03T15:00:00+00:00",
+        "viento_10m_ms": 4.078551769256592,
+        "direccion_10m_deg": 24.27977752685547
+      },
+      {
+        "hora_pronostico": 70,
+        "valido_para": "2027-01-03T16:00:00+00:00",
+        "viento_10m_ms": 3.0246028900146484,
+        "direccion_10m_deg": 34.5618896484375
+      },
+      {
+        "hora_pronostico": 71,
+        "valido_para": "2027-01-03T17:00:00+00:00",
+        "viento_10m_ms": 2.2224295139312744,
+        "direccion_10m_deg": 43.7494010925293
+      },
+      {
+        "hora_pronostico": 72,
+        "valido_para": "2027-01-03T18:00:00+00:00",
+        "viento_10m_ms": 1.715664029121399,
+        "direccion_10m_deg": 63.653717041015625
+      }
+    ],
+    "Oyarvide (Canal Punta Indio)": [
+      {
+        "hora_pronostico": 0,
+        "valido_para": "2026-12-31T18:00:00+00:00",
+        "viento_10m_ms": 3.8605902194976807,
+        "direccion_10m_deg": 8.292251586914062
+      },
+      {
+        "hora_pronostico": 1,
+        "valido_para": "2026-12-31T19:00:00+00:00",
+        "viento_10m_ms": 4.213684558868408,
+        "direccion_10m_deg": 356.1371154785156
+      },
+      {
+        "hora_pronostico": 2,
+        "valido_para": "2026-12-31T20:00:00+00:00",
+        "viento_10m_ms": 5.011573791503906,
+        "direccion_10m_deg": 350.7508850097656
+      },
+      {
+        "hora_pronostico": 3,
+        "valido_para": "2026-12-31T21:00:00+00:00",
+        "viento_10m_ms": 5.278892993927002,
+        "direccion_10m_deg": 0.00969696044921875
+      },
+      {
+        "hora_pronostico": 4,
+        "valido_para": "2026-12-31T22:00:00+00:00",
+        "viento_10m_ms": 5.775933265686035,
+        "direccion_10m_deg": 4.393424987792969
+      },
+      {
+        "hora_pronostico": 5,
+        "valido_para": "2026-12-31T23:00:00+00:00",
+        "viento_10m_ms": 5.472268581390381,
+        "direccion_10m_deg": 23.84026336669922
+      },
+      {
+        "hora_pronostico": 6,
+        "valido_para": "2027-01-01T00:00:00+00:00",
+        "viento_10m_ms": 5.825133323669434,
+        "direccion_10m_deg": 21.752296447753906
+      },
+      {
+        "hora_pronostico": 7,
+        "valido_para": "2027-01-01T01:00:00+00:00",
+        "viento_10m_ms": 5.56082010269165,
+        "direccion_10m_deg": 14.236358642578125
+      },
+      {
+        "hora_pronostico": 8,
+        "valido_para": "2027-01-01T02:00:00+00:00",
+        "viento_10m_ms": 5.875077247619629,
+        "direccion_10m_deg": 17.8797607421875
+      },
+      {
+        "hora_pronostico": 9,
+        "valido_para": "2027-01-01T03:00:00+00:00",
+        "viento_10m_ms": 6.550321102142334,
+        "direccion_10m_deg": 8.924461364746094
+      },
+      {
+        "hora_pronostico": 10,
+        "valido_para": "2027-01-01T04:00:00+00:00",
+        "viento_10m_ms": 6.465171813964844,
+        "direccion_10m_deg": 1.22467041015625
+      },
+      {
+        "hora_pronostico": 11,
+        "valido_para": "2027-01-01T05:00:00+00:00",
+        "viento_10m_ms": 6.72664213180542,
+        "direccion_10m_deg": 353.59619140625
+      },
+      {
+        "hora_pronostico": 12,
+        "valido_para": "2027-01-01T06:00:00+00:00",
+        "viento_10m_ms": 7.0689287185668945,
+        "direccion_10m_deg": 342.62384033203125
+      },
+      {
+        "hora_pronostico": 13,
+        "valido_para": "2027-01-01T07:00:00+00:00",
+        "viento_10m_ms": 7.1579084396362305,
+        "direccion_10m_deg": 331.24212646484375
+      },
+      {
+        "hora_pronostico": 14,
+        "valido_para": "2027-01-01T08:00:00+00:00",
+        "viento_10m_ms": 6.871556282043457,
+        "direccion_10m_deg": 319.31781005859375
+      },
+      {
+        "hora_pronostico": 15,
+        "valido_para": "2027-01-01T09:00:00+00:00",
+        "viento_10m_ms": 6.495389938354492,
+        "direccion_10m_deg": 308.185302734375
+      },
+      {
+        "hora_pronostico": 16,
+        "valido_para": "2027-01-01T10:00:00+00:00",
+        "viento_10m_ms": 6.260098934173584,
+        "direccion_10m_deg": 307.7978515625
+      },
+      {
+        "hora_pronostico": 17,
+        "valido_para": "2027-01-01T11:00:00+00:00",
+        "viento_10m_ms": 5.428938865661621,
+        "direccion_10m_deg": 305.0314025878906
+      },
+      {
+        "hora_pronostico": 18,
+        "valido_para": "2027-01-01T12:00:00+00:00",
+        "viento_10m_ms": 6.196362495422363,
+        "direccion_10m_deg": 297.157470703125
+      },
+      {
+        "hora_pronostico": 19,
+        "valido_para": "2027-01-01T13:00:00+00:00",
+        "viento_10m_ms": 5.202267646789551,
+        "direccion_10m_deg": 284.84088134765625
+      },
+      {
+        "hora_pronostico": 20,
+        "valido_para": "2027-01-01T14:00:00+00:00",
+        "viento_10m_ms": 4.321984767913818,
+        "direccion_10m_deg": 291.6297607421875
+      },
+      {
+        "hora_pronostico": 21,
+        "valido_para": "2027-01-01T15:00:00+00:00",
+        "viento_10m_ms": 4.437420845031738,
+        "direccion_10m_deg": 319.1369323730469
+      },
+      {
+        "hora_pronostico": 22,
+        "valido_para": "2027-01-01T16:00:00+00:00",
+        "viento_10m_ms": 4.038637638092041,
+        "direccion_10m_deg": 333.5543518066406
+      },
+      {
+        "hora_pronostico": 23,
+        "valido_para": "2027-01-01T17:00:00+00:00",
+        "viento_10m_ms": 3.957760810852051,
+        "direccion_10m_deg": 349.60040283203125
+      },
+      {
+        "hora_pronostico": 24,
+        "valido_para": "2027-01-01T18:00:00+00:00",
+        "viento_10m_ms": 3.455390691757202,
+        "direccion_10m_deg": 356.8661804199219
+      },
+      {
+        "hora_pronostico": 25,
+        "valido_para": "2027-01-01T19:00:00+00:00",
+        "viento_10m_ms": 2.682568311691284,
+        "direccion_10m_deg": 19.953094482421875
+      },
+      {
+        "hora_pronostico": 26,
+        "valido_para": "2027-01-01T20:00:00+00:00",
+        "viento_10m_ms": 2.9447364807128906,
+        "direccion_10m_deg": 64.65404510498047
+      },
+      {
+        "hora_pronostico": 27,
+        "valido_para": "2027-01-01T21:00:00+00:00",
+        "viento_10m_ms": 3.973891258239746,
+        "direccion_10m_deg": 79.74359893798828
+      },
+      {
+        "hora_pronostico": 28,
+        "valido_para": "2027-01-01T22:00:00+00:00",
+        "viento_10m_ms": 4.586815357208252,
+        "direccion_10m_deg": 79.15336608886719
+      },
+      {
+        "hora_pronostico": 29,
+        "valido_para": "2027-01-01T23:00:00+00:00",
+        "viento_10m_ms": 5.7468647956848145,
+        "direccion_10m_deg": 91.25907897949219
+      },
+      {
+        "hora_pronostico": 30,
+        "valido_para": "2027-01-02T00:00:00+00:00",
+        "viento_10m_ms": 6.702970504760742,
+        "direccion_10m_deg": 82.54391479492188
+      },
+      {
+        "hora_pronostico": 31,
+        "valido_para": "2027-01-02T01:00:00+00:00",
+        "viento_10m_ms": 6.472052574157715,
+        "direccion_10m_deg": 74.71484375
+      },
+      {
+        "hora_pronostico": 32,
+        "valido_para": "2027-01-02T02:00:00+00:00",
+        "viento_10m_ms": 6.236246585845947,
+        "direccion_10m_deg": 69.12142944335938
+      },
+      {
+        "hora_pronostico": 33,
+        "valido_para": "2027-01-02T03:00:00+00:00",
+        "viento_10m_ms": 6.291219234466553,
+        "direccion_10m_deg": 62.104454040527344
+      },
+      {
+        "hora_pronostico": 34,
+        "valido_para": "2027-01-02T04:00:00+00:00",
+        "viento_10m_ms": 6.141841888427734,
+        "direccion_10m_deg": 53.62025451660156
+      },
+      {
+        "hora_pronostico": 35,
+        "valido_para": "2027-01-02T05:00:00+00:00",
+        "viento_10m_ms": 5.547981262207031,
+        "direccion_10m_deg": 42.93449783325195
+      },
+      {
+        "hora_pronostico": 36,
+        "valido_para": "2027-01-02T06:00:00+00:00",
+        "viento_10m_ms": 5.997426509857178,
+        "direccion_10m_deg": 25.502700805664062
+      },
+      {
+        "hora_pronostico": 37,
+        "valido_para": "2027-01-02T07:00:00+00:00",
+        "viento_10m_ms": 6.360859394073486,
+        "direccion_10m_deg": 19.240234375
+      },
+      {
+        "hora_pronostico": 38,
+        "valido_para": "2027-01-02T08:00:00+00:00",
+        "viento_10m_ms": 5.987441539764404,
+        "direccion_10m_deg": 12.006523132324219
+      },
+      {
+        "hora_pronostico": 39,
+        "valido_para": "2027-01-02T09:00:00+00:00",
+        "viento_10m_ms": 5.344158172607422,
+        "direccion_10m_deg": 6.771812438964844
+      },
+      {
+        "hora_pronostico": 40,
+        "valido_para": "2027-01-02T10:00:00+00:00",
+        "viento_10m_ms": 4.93718147277832,
+        "direccion_10m_deg": 6.703819274902344
+      },
+      {
+        "hora_pronostico": 41,
+        "valido_para": "2027-01-02T11:00:00+00:00",
+        "viento_10m_ms": 4.791524887084961,
+        "direccion_10m_deg": 3.1525802612304688
+      },
+      {
+        "hora_pronostico": 42,
+        "valido_para": "2027-01-02T12:00:00+00:00",
+        "viento_10m_ms": 5.072582244873047,
+        "direccion_10m_deg": 1.7321853637695312
+      },
+      {
+        "hora_pronostico": 43,
+        "valido_para": "2027-01-02T13:00:00+00:00",
+        "viento_10m_ms": 4.3605217933654785,
+        "direccion_10m_deg": 3.9650726318359375
+      },
+      {
+        "hora_pronostico": 44,
+        "valido_para": "2027-01-02T14:00:00+00:00",
+        "viento_10m_ms": 3.608934164047241,
+        "direccion_10m_deg": 10.769874572753906
+      },
+      {
+        "hora_pronostico": 45,
+        "valido_para": "2027-01-02T15:00:00+00:00",
+        "viento_10m_ms": 3.2844672203063965,
+        "direccion_10m_deg": 25.05828857421875
+      },
+      {
+        "hora_pronostico": 46,
+        "valido_para": "2027-01-02T16:00:00+00:00",
+        "viento_10m_ms": 2.715170383453369,
+        "direccion_10m_deg": 78.074462890625
+      },
+      {
+        "hora_pronostico": 47,
+        "valido_para": "2027-01-02T17:00:00+00:00",
+        "viento_10m_ms": 3.4527854919433594,
+        "direccion_10m_deg": 109.04241180419922
+      },
+      {
+        "hora_pronostico": 48,
+        "valido_para": "2027-01-02T18:00:00+00:00",
+        "viento_10m_ms": 4.900476932525635,
+        "direccion_10m_deg": 113.90531158447266
+      },
+      {
+        "hora_pronostico": 49,
+        "valido_para": "2027-01-02T19:00:00+00:00",
+        "viento_10m_ms": 6.861822128295898,
+        "direccion_10m_deg": 103.32598876953125
+      },
+      {
+        "hora_pronostico": 50,
+        "valido_para": "2027-01-02T20:00:00+00:00",
+        "viento_10m_ms": 7.669081211090088,
+        "direccion_10m_deg": 96.97543334960938
+      },
+      {
+        "hora_pronostico": 51,
+        "valido_para": "2027-01-02T21:00:00+00:00",
+        "viento_10m_ms": 7.2197136878967285,
+        "direccion_10m_deg": 91.05699157714844
+      },
+      {
+        "hora_pronostico": 52,
+        "valido_para": "2027-01-02T22:00:00+00:00",
+        "viento_10m_ms": 7.59696626663208,
+        "direccion_10m_deg": 84.63117218017578
+      },
+      {
+        "hora_pronostico": 53,
+        "valido_para": "2027-01-02T23:00:00+00:00",
+        "viento_10m_ms": 9.141944885253906,
+        "direccion_10m_deg": 75.6655502319336
+      },
+      {
+        "hora_pronostico": 54,
+        "valido_para": "2027-01-03T00:00:00+00:00",
+        "viento_10m_ms": 8.373214721679688,
+        "direccion_10m_deg": 68.09463500976562
+      },
+      {
+        "hora_pronostico": 55,
+        "valido_para": "2027-01-03T01:00:00+00:00",
+        "viento_10m_ms": 5.891791820526123,
+        "direccion_10m_deg": 63.16954040527344
+      },
+      {
+        "hora_pronostico": 56,
+        "valido_para": "2027-01-03T02:00:00+00:00",
+        "viento_10m_ms": 4.881890296936035,
+        "direccion_10m_deg": 45.49634552001953
+      },
+      {
+        "hora_pronostico": 57,
+        "valido_para": "2027-01-03T03:00:00+00:00",
+        "viento_10m_ms": 6.978804588317871,
+        "direccion_10m_deg": 36.94965744018555
+      },
+      {
+        "hora_pronostico": 58,
+        "valido_para": "2027-01-03T04:00:00+00:00",
+        "viento_10m_ms": 6.863097190856934,
+        "direccion_10m_deg": 33.74201202392578
+      },
+      {
+        "hora_pronostico": 59,
+        "valido_para": "2027-01-03T05:00:00+00:00",
+        "viento_10m_ms": 6.526498794555664,
+        "direccion_10m_deg": 31.349925994873047
+      },
+      {
+        "hora_pronostico": 60,
+        "valido_para": "2027-01-03T06:00:00+00:00",
+        "viento_10m_ms": 6.5945916175842285,
+        "direccion_10m_deg": 29.49652099609375
+      },
+      {
+        "hora_pronostico": 61,
+        "valido_para": "2027-01-03T07:00:00+00:00",
+        "viento_10m_ms": 6.926224231719971,
+        "direccion_10m_deg": 25.82854461669922
+      },
+      {
+        "hora_pronostico": 62,
+        "valido_para": "2027-01-03T08:00:00+00:00",
+        "viento_10m_ms": 6.880201816558838,
+        "direccion_10m_deg": 23.27191162109375
+      },
+      {
+        "hora_pronostico": 63,
+        "valido_para": "2027-01-03T09:00:00+00:00",
+        "viento_10m_ms": 6.840442657470703,
+        "direccion_10m_deg": 22.14898681640625
+      },
+      {
+        "hora_pronostico": 64,
+        "valido_para": "2027-01-03T10:00:00+00:00",
+        "viento_10m_ms": 6.706691741943359,
+        "direccion_10m_deg": 17.378341674804688
+      },
+      {
+        "hora_pronostico": 65,
+        "valido_para": "2027-01-03T11:00:00+00:00",
+        "viento_10m_ms": 6.474114418029785,
+        "direccion_10m_deg": 13.698997497558594
+      },
+      {
+        "hora_pronostico": 66,
+        "valido_para": "2027-01-03T12:00:00+00:00",
+        "viento_10m_ms": 6.863178253173828,
+        "direccion_10m_deg": 10.225601196289062
+      },
+      {
+        "hora_pronostico": 67,
+        "valido_para": "2027-01-03T13:00:00+00:00",
+        "viento_10m_ms": 6.515893936157227,
+        "direccion_10m_deg": 15.865493774414062
+      },
+      {
+        "hora_pronostico": 68,
+        "valido_para": "2027-01-03T14:00:00+00:00",
+        "viento_10m_ms": 5.278642654418945,
+        "direccion_10m_deg": 14.61126708984375
+      },
+      {
+        "hora_pronostico": 69,
+        "valido_para": "2027-01-03T15:00:00+00:00",
+        "viento_10m_ms": 4.093672752380371,
+        "direccion_10m_deg": 12.745384216308594
+      },
+      {
+        "hora_pronostico": 70,
+        "valido_para": "2027-01-03T16:00:00+00:00",
+        "viento_10m_ms": 1.3881486654281616,
+        "direccion_10m_deg": 43.644187927246094
+      },
+      {
+        "hora_pronostico": 71,
+        "valido_para": "2027-01-03T17:00:00+00:00",
+        "viento_10m_ms": 1.4211903810501099,
+        "direccion_10m_deg": 120.87680053710938
+      },
+      {
+        "hora_pronostico": 72,
+        "valido_para": "2027-01-03T18:00:00+00:00",
+        "viento_10m_ms": 3.190091609954834,
+        "direccion_10m_deg": 124.74356079101562
+      }
+    ],
+    "San Clemente del Tuyú": [
+      {
+        "hora_pronostico": 0,
+        "valido_para": "2026-12-31T18:00:00+00:00",
+        "viento_10m_ms": 7.586276054382324,
+        "direccion_10m_deg": 329.85565185546875
+      },
+      {
+        "hora_pronostico": 1,
+        "valido_para": "2026-12-31T19:00:00+00:00",
+        "viento_10m_ms": 6.760443687438965,
+        "direccion_10m_deg": 324.8083801269531
+      },
+      {
+        "hora_pronostico": 2,
+        "valido_para": "2026-12-31T20:00:00+00:00",
+        "viento_10m_ms": 6.3657450675964355,
+        "direccion_10m_deg": 323.43017578125
+      },
+      {
+        "hora_pronostico": 3,
+        "valido_para": "2026-12-31T21:00:00+00:00",
+        "viento_10m_ms": 5.696540355682373,
+        "direccion_10m_deg": 324.4288330078125
+      },
+      {
+        "hora_pronostico": 4,
+        "valido_para": "2026-12-31T22:00:00+00:00",
+        "viento_10m_ms": 7.658295154571533,
+        "direccion_10m_deg": 343.044921875
+      },
+      {
+        "hora_pronostico": 5,
+        "valido_para": "2026-12-31T23:00:00+00:00",
+        "viento_10m_ms": 7.2769083976745605,
+        "direccion_10m_deg": 340.8670959472656
+      },
+      {
+        "hora_pronostico": 6,
+        "valido_para": "2027-01-01T00:00:00+00:00",
+        "viento_10m_ms": 7.37340784072876,
+        "direccion_10m_deg": 338.857421875
+      },
+      {
+        "hora_pronostico": 7,
+        "valido_para": "2027-01-01T01:00:00+00:00",
+        "viento_10m_ms": 7.367504119873047,
+        "direccion_10m_deg": 336.7550354003906
+      },
+      {
+        "hora_pronostico": 8,
+        "valido_para": "2027-01-01T02:00:00+00:00",
+        "viento_10m_ms": 7.451286792755127,
+        "direccion_10m_deg": 329.0992126464844
+      },
+      {
+        "hora_pronostico": 9,
+        "valido_para": "2027-01-01T03:00:00+00:00",
+        "viento_10m_ms": 7.06777811050415,
+        "direccion_10m_deg": 325.41778564453125
+      },
+      {
+        "hora_pronostico": 10,
+        "valido_para": "2027-01-01T04:00:00+00:00",
+        "viento_10m_ms": 6.85411262512207,
+        "direccion_10m_deg": 320.7856750488281
+      },
+      {
+        "hora_pronostico": 11,
+        "valido_para": "2027-01-01T05:00:00+00:00",
+        "viento_10m_ms": 7.04984188079834,
+        "direccion_10m_deg": 318.06768798828125
+      },
+      {
+        "hora_pronostico": 12,
+        "valido_para": "2027-01-01T06:00:00+00:00",
+        "viento_10m_ms": 7.390026092529297,
+        "direccion_10m_deg": 313.3988037109375
+      },
+      {
+        "hora_pronostico": 13,
+        "valido_para": "2027-01-01T07:00:00+00:00",
+        "viento_10m_ms": 6.516736030578613,
+        "direccion_10m_deg": 306.26177978515625
+      },
+      {
+        "hora_pronostico": 14,
+        "valido_para": "2027-01-01T08:00:00+00:00",
+        "viento_10m_ms": 3.934645891189575,
+        "direccion_10m_deg": 276.48052978515625
+      },
+      {
+        "hora_pronostico": 15,
+        "valido_para": "2027-01-01T09:00:00+00:00",
+        "viento_10m_ms": 3.106614589691162,
+        "direccion_10m_deg": 244.8204803466797
+      },
+      {
+        "hora_pronostico": 16,
+        "valido_para": "2027-01-01T10:00:00+00:00",
+        "viento_10m_ms": 2.784832000732422,
+        "direccion_10m_deg": 275.1490478515625
+      },
+      {
+        "hora_pronostico": 17,
+        "valido_para": "2027-01-01T11:00:00+00:00",
+        "viento_10m_ms": 3.321742057800293,
+        "direccion_10m_deg": 279.5458984375
+      },
+      {
+        "hora_pronostico": 18,
+        "valido_para": "2027-01-01T12:00:00+00:00",
+        "viento_10m_ms": 4.699456214904785,
+        "direccion_10m_deg": 276.8331298828125
+      },
+      {
+        "hora_pronostico": 19,
+        "valido_para": "2027-01-01T13:00:00+00:00",
+        "viento_10m_ms": 4.962860584259033,
+        "direccion_10m_deg": 264.9609069824219
+      },
+      {
+        "hora_pronostico": 20,
+        "valido_para": "2027-01-01T14:00:00+00:00",
+        "viento_10m_ms": 4.4739227294921875,
+        "direccion_10m_deg": 269.62005615234375
+      },
+      {
+        "hora_pronostico": 21,
+        "valido_para": "2027-01-01T15:00:00+00:00",
+        "viento_10m_ms": 3.575015068054199,
+        "direccion_10m_deg": 264.00146484375
+      },
+      {
+        "hora_pronostico": 22,
+        "valido_para": "2027-01-01T16:00:00+00:00",
+        "viento_10m_ms": 3.890594244003296,
+        "direccion_10m_deg": 138.86949157714844
+      },
+      {
+        "hora_pronostico": 23,
+        "valido_para": "2027-01-01T17:00:00+00:00",
+        "viento_10m_ms": 6.355633735656738,
+        "direccion_10m_deg": 115.18360900878906
+      },
+      {
+        "hora_pronostico": 24,
+        "valido_para": "2027-01-01T18:00:00+00:00",
+        "viento_10m_ms": 7.153534889221191,
+        "direccion_10m_deg": 114.86771392822266
+      },
+      {
+        "hora_pronostico": 25,
+        "valido_para": "2027-01-01T19:00:00+00:00",
+        "viento_10m_ms": 6.8650970458984375,
+        "direccion_10m_deg": 108.0909423828125
+      },
+      {
+        "hora_pronostico": 26,
+        "valido_para": "2027-01-01T20:00:00+00:00",
+        "viento_10m_ms": 7.208768844604492,
+        "direccion_10m_deg": 106.91582489013672
+      },
+      {
+        "hora_pronostico": 27,
+        "valido_para": "2027-01-01T21:00:00+00:00",
+        "viento_10m_ms": 6.78424596786499,
+        "direccion_10m_deg": 104.42262268066406
+      },
+      {
+        "hora_pronostico": 28,
+        "valido_para": "2027-01-01T22:00:00+00:00",
+        "viento_10m_ms": 5.9471259117126465,
+        "direccion_10m_deg": 101.12452697753906
+      },
+      {
+        "hora_pronostico": 29,
+        "valido_para": "2027-01-01T23:00:00+00:00",
+        "viento_10m_ms": 5.722744941711426,
+        "direccion_10m_deg": 95.4496841430664
+      },
+      {
+        "hora_pronostico": 30,
+        "valido_para": "2027-01-02T00:00:00+00:00",
+        "viento_10m_ms": 5.4776611328125,
+        "direccion_10m_deg": 86.9372329711914
+      },
+      {
+        "hora_pronostico": 31,
+        "valido_para": "2027-01-02T01:00:00+00:00",
+        "viento_10m_ms": 5.167909622192383,
+        "direccion_10m_deg": 77.7437515258789
+      },
+      {
+        "hora_pronostico": 32,
+        "valido_para": "2027-01-02T02:00:00+00:00",
+        "viento_10m_ms": 4.730547904968262,
+        "direccion_10m_deg": 69.89006042480469
+      },
+      {
+        "hora_pronostico": 33,
+        "valido_para": "2027-01-02T03:00:00+00:00",
+        "viento_10m_ms": 4.338850021362305,
+        "direccion_10m_deg": 54.64029312133789
+      },
+      {
+        "hora_pronostico": 34,
+        "valido_para": "2027-01-02T04:00:00+00:00",
+        "viento_10m_ms": 4.276019096374512,
+        "direccion_10m_deg": 43.35199737548828
+      },
+      {
+        "hora_pronostico": 35,
+        "valido_para": "2027-01-02T05:00:00+00:00",
+        "viento_10m_ms": 4.15676212310791,
+        "direccion_10m_deg": 35.20235061645508
+      },
+      {
+        "hora_pronostico": 36,
+        "valido_para": "2027-01-02T06:00:00+00:00",
+        "viento_10m_ms": 3.4641268253326416,
+        "direccion_10m_deg": 25.78160858154297
+      },
+      {
+        "hora_pronostico": 37,
+        "valido_para": "2027-01-02T07:00:00+00:00",
+        "viento_10m_ms": 3.9208719730377197,
+        "direccion_10m_deg": 15.218711853027344
+      },
+      {
+        "hora_pronostico": 38,
+        "valido_para": "2027-01-02T08:00:00+00:00",
+        "viento_10m_ms": 3.554600715637207,
+        "direccion_10m_deg": 3.8310470581054688
+      },
+      {
+        "hora_pronostico": 39,
+        "valido_para": "2027-01-02T09:00:00+00:00",
+        "viento_10m_ms": 3.0703625679016113,
+        "direccion_10m_deg": 6.130195617675781
+      },
+      {
+        "hora_pronostico": 40,
+        "valido_para": "2027-01-02T10:00:00+00:00",
+        "viento_10m_ms": 3.774000406265259,
+        "direccion_10m_deg": 353.617431640625
+      },
+      {
+        "hora_pronostico": 41,
+        "valido_para": "2027-01-02T11:00:00+00:00",
+        "viento_10m_ms": 4.161382675170898,
+        "direccion_10m_deg": 343.5776062011719
+      },
+      {
+        "hora_pronostico": 42,
+        "valido_para": "2027-01-02T12:00:00+00:00",
+        "viento_10m_ms": 4.843743324279785,
+        "direccion_10m_deg": 338.31451416015625
+      },
+      {
+        "hora_pronostico": 43,
+        "valido_para": "2027-01-02T13:00:00+00:00",
+        "viento_10m_ms": 4.839944362640381,
+        "direccion_10m_deg": 336.860107421875
+      },
+      {
+        "hora_pronostico": 44,
+        "valido_para": "2027-01-02T14:00:00+00:00",
+        "viento_10m_ms": 4.699949741363525,
+        "direccion_10m_deg": 339.22698974609375
+      },
+      {
+        "hora_pronostico": 45,
+        "valido_para": "2027-01-02T15:00:00+00:00",
+        "viento_10m_ms": 4.566037178039551,
+        "direccion_10m_deg": 348.14117431640625
+      },
+      {
+        "hora_pronostico": 46,
+        "valido_para": "2027-01-02T16:00:00+00:00",
+        "viento_10m_ms": 4.516905784606934,
+        "direccion_10m_deg": 356.904052734375
+      },
+      {
+        "hora_pronostico": 47,
+        "valido_para": "2027-01-02T17:00:00+00:00",
+        "viento_10m_ms": 4.574378967285156,
+        "direccion_10m_deg": 11.8277587890625
+      },
+      {
+        "hora_pronostico": 48,
+        "valido_para": "2027-01-02T18:00:00+00:00",
+        "viento_10m_ms": 4.729598045349121,
+        "direccion_10m_deg": 21.584152221679688
+      },
+      {
+        "hora_pronostico": 49,
+        "valido_para": "2027-01-02T19:00:00+00:00",
+        "viento_10m_ms": 4.848867416381836,
+        "direccion_10m_deg": 27.177391052246094
+      },
+      {
+        "hora_pronostico": 50,
+        "valido_para": "2027-01-02T20:00:00+00:00",
+        "viento_10m_ms": 5.347411632537842,
+        "direccion_10m_deg": 35.992340087890625
+      },
+      {
+        "hora_pronostico": 51,
+        "valido_para": "2027-01-02T21:00:00+00:00",
+        "viento_10m_ms": 5.577759265899658,
+        "direccion_10m_deg": 42.47852325439453
+      },
+      {
+        "hora_pronostico": 52,
+        "valido_para": "2027-01-02T22:00:00+00:00",
+        "viento_10m_ms": 5.451766014099121,
+        "direccion_10m_deg": 47.586273193359375
+      },
+      {
+        "hora_pronostico": 53,
+        "valido_para": "2027-01-02T23:00:00+00:00",
+        "viento_10m_ms": 6.190165996551514,
+        "direccion_10m_deg": 46.8435173034668
+      },
+      {
+        "hora_pronostico": 54,
+        "valido_para": "2027-01-03T00:00:00+00:00",
+        "viento_10m_ms": 7.083747863769531,
+        "direccion_10m_deg": 45.228111267089844
+      },
+      {
+        "hora_pronostico": 55,
+        "valido_para": "2027-01-03T01:00:00+00:00",
+        "viento_10m_ms": 7.521339416503906,
+        "direccion_10m_deg": 41.28587341308594
+      },
+      {
+        "hora_pronostico": 56,
+        "valido_para": "2027-01-03T02:00:00+00:00",
+        "viento_10m_ms": 7.704487323760986,
+        "direccion_10m_deg": 39.039405822753906
+      },
+      {
+        "hora_pronostico": 57,
+        "valido_para": "2027-01-03T03:00:00+00:00",
+        "viento_10m_ms": 7.304290294647217,
+        "direccion_10m_deg": 35.52993392944336
+      },
+      {
+        "hora_pronostico": 58,
+        "valido_para": "2027-01-03T04:00:00+00:00",
+        "viento_10m_ms": 6.94888973236084,
+        "direccion_10m_deg": 26.325408935546875
+      },
+      {
+        "hora_pronostico": 59,
+        "valido_para": "2027-01-03T05:00:00+00:00",
+        "viento_10m_ms": 7.000232696533203,
+        "direccion_10m_deg": 20.066085815429688
+      },
+      {
+        "hora_pronostico": 60,
+        "valido_para": "2027-01-03T06:00:00+00:00",
+        "viento_10m_ms": 7.217405319213867,
+        "direccion_10m_deg": 13.5694580078125
+      },
+      {
+        "hora_pronostico": 61,
+        "valido_para": "2027-01-03T07:00:00+00:00",
+        "viento_10m_ms": 7.372918605804443,
+        "direccion_10m_deg": 8.104957580566406
+      },
+      {
+        "hora_pronostico": 62,
+        "valido_para": "2027-01-03T08:00:00+00:00",
+        "viento_10m_ms": 6.771592140197754,
+        "direccion_10m_deg": 4.040657043457031
+      },
+      {
+        "hora_pronostico": 63,
+        "valido_para": "2027-01-03T09:00:00+00:00",
+        "viento_10m_ms": 6.797257900238037,
+        "direccion_10m_deg": 3.3218536376953125
+      },
+      {
+        "hora_pronostico": 64,
+        "valido_para": "2027-01-03T10:00:00+00:00",
+        "viento_10m_ms": 6.966003894805908,
+        "direccion_10m_deg": 359.5865478515625
+      },
+      {
+        "hora_pronostico": 65,
+        "valido_para": "2027-01-03T11:00:00+00:00",
+        "viento_10m_ms": 7.015961647033691,
+        "direccion_10m_deg": 0.5806732177734375
+      },
+      {
+        "hora_pronostico": 66,
+        "valido_para": "2027-01-03T12:00:00+00:00",
+        "viento_10m_ms": 7.788310527801514,
+        "direccion_10m_deg": 355.1329650878906
+      },
+      {
+        "hora_pronostico": 67,
+        "valido_para": "2027-01-03T13:00:00+00:00",
+        "viento_10m_ms": 7.179233074188232,
+        "direccion_10m_deg": 355.98431396484375
+      },
+      {
+        "hora_pronostico": 68,
+        "valido_para": "2027-01-03T14:00:00+00:00",
+        "viento_10m_ms": 6.200954437255859,
+        "direccion_10m_deg": 357.23004150390625
+      },
+      {
+        "hora_pronostico": 69,
+        "valido_para": "2027-01-03T15:00:00+00:00",
+        "viento_10m_ms": 5.485807418823242,
+        "direccion_10m_deg": 357.4476318359375
+      },
+      {
+        "hora_pronostico": 70,
+        "valido_para": "2027-01-03T16:00:00+00:00",
+        "viento_10m_ms": 4.991656303405762,
+        "direccion_10m_deg": 8.018409729003906
+      },
+      {
+        "hora_pronostico": 71,
+        "valido_para": "2027-01-03T17:00:00+00:00",
+        "viento_10m_ms": 4.681924819946289,
+        "direccion_10m_deg": 19.76757049560547
+      },
+      {
+        "hora_pronostico": 72,
+        "valido_para": "2027-01-03T18:00:00+00:00",
+        "viento_10m_ms": 4.872149467468262,
+        "direccion_10m_deg": 34.345123291015625
+      }
+    ]
+  }
+}
